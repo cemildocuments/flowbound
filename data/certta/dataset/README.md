@@ -1,0 +1,19 @@
+# Bundled packet-sequence inputs
+
+This package uses `CICDOH20/json/all.json` and `TIISSRC23/json/all.json`, authenticated by the root `input_manifest.json`. The corresponding `train.json`, `valid.json`, `test.json` and label files are also bundled for source context. The package prepares its own grouped cohorts from the two `all.json` files; upstream PCAPs and `statistics.json` are not required by any packaged experiment.
+
+The following dataset-layout description is retained from the CertTA source artifact. Upstream repository, commit, licenses and dataset attribution are recorded in the root `THIRD_PARTY_NOTICES.md` and `input_manifest.json`.
+
+# Datasets
+
+There are two directories for each dataset (CICDOH20 and TIISSRC23):
+
+1. `json/`
+
+  *  `statistics.json` contains the total number of flows in the training/test/validation set, the number of classes and the number of flows for each individual class.
+  *  `train.json`, `test.json` and `valid.json` contain the flow records of the training/test/validation set, respectively. Each flow record is a dictionary instance containing metadata such as the directional packet length sequence, timestamp sequence, number of packets in the flow, flow label and PCAP file path.
+
+2. `pcap/`
+
+  *  Each class in the dataset corresponds to a subdirectory in `pcap/`, which contains the PCAP files for 5-tuple-identified flow sampels.
+  *  Due to the repository size limit, these PCAP files are not provided in our [Github repository](https://github.com/InspiringGroup-Lab/CertTA). The complete artifiacts can be accessed in our [Zenodo repository](https://doi.org/10.5281/zenodo.15580292).

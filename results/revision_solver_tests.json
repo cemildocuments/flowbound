@@ -1,0 +1,9 @@
+{
+  "cases": 120,
+  "exhaustive_schedules": 22967,
+  "finite_optima": 69,
+  "discrepancies": 0,
+  "budget_ticks": 8,
+  "seed": 18473,
+  "seconds": 0.6343530839658342
+}

@@ -1,0 +1,8 @@
+{
+  "models": 20,
+  "independently_checked_clean_records": 17670,
+  "independently_replayed_witnesses": 3865,
+  "discrepancies": 0,
+  "seconds": 2.3592982919999486,
+  "method": "Separate Python feature construction, exporter segmentation, and tree traversal from tests/test_maxgap.py; no calls to maxgap scorer or witness constructor."
+}

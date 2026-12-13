@@ -1,0 +1,25 @@
+{
+  "training_records": 6925,
+  "training_seconds": 0.09346562500013533,
+  "validation_benign": 685,
+  "validation_fpr": 0.0072992700729927005,
+  "alarm": 1827227,
+  "columns": [
+    8,
+    9,
+    10,
+    11
+  ],
+  "feature_names": [
+    "duration_us",
+    "mean_gap_us_floor",
+    "packet_rate_floor",
+    "byte_rate_floor"
+  ],
+  "fidelity": {
+    "test_exported_records": 1343,
+    "label_disagreements": 0,
+    "max_probability_error": 1.2305251384514548e-06,
+    "kendall_tau_b": 1.0
+  }
+}

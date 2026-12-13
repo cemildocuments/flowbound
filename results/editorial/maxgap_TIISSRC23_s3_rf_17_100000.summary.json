@@ -1,0 +1,197 @@
+{
+  "key": "maxgap_TIISSRC23_s3_rf_17_100000",
+  "dataset": "TIISSRC23",
+  "split": 3,
+  "timeout_us": 100000,
+  "seed": 17,
+  "feature_count": 13,
+  "workers": 3,
+  "batch_seconds": 4.035540708000553,
+  "training_records": 4745,
+  "training_seconds": 0.08989574999941397,
+  "validation_benign": 438,
+  "validation_fpr": 0.0091324200913242,
+  "alarm": 1387343,
+  "maximum_gap_nodes": 60,
+  "maximum_gap_trees": 28,
+  "maximum_gap_feature_importance": 0.06192437141734774,
+  "fidelity": {
+    "records": 1455,
+    "label_disagreements": 0,
+    "max_score_error": 2.2396131860169533e-06,
+    "kendall_tau_b": 1.0
+  },
+  "baseline_path": "results/revision/TIISSRC23_s3_rf_17_refit_100000.jsonl",
+  "baseline_sha256": "e9fe6d578e0a833e94666d5ce8997e9911cb6dd1eb71f9c54b807c3656b08fd6",
+  "thirteen_feature": {
+    "records": 892,
+    "malicious": 446,
+    "benign": 446,
+    "clean_detected": 403,
+    "false_positives": 7,
+    "infinite_malicious": 28,
+    "curves": {
+      "10000": {
+        "radius": 397,
+        "fixed_radius": 398,
+        "split_radius": 402
+      },
+      "50000": {
+        "radius": 356,
+        "fixed_radius": 385,
+        "split_radius": 371
+      },
+      "100000": {
+        "radius": 191,
+        "fixed_radius": 368,
+        "split_radius": 198
+      },
+      "200000": {
+        "radius": 31,
+        "fixed_radius": 344,
+        "split_radius": 31
+      },
+      "500000": {
+        "radius": 28,
+        "fixed_radius": 334,
+        "split_radius": 28
+      },
+      "1000000": {
+        "radius": 28,
+        "fixed_radius": 266,
+        "split_radius": 28
+      }
+    },
+    "detected_runtime_ms": {
+      "n": 410,
+      "median": 19.106749999991735,
+      "p95": 92.93456890018204
+    },
+    "categories": {
+      "0": {
+        "n": 196,
+        "clean": 1,
+        "certified_100ms": 0
+      },
+      "1": {
+        "n": 250,
+        "clean": 6,
+        "certified_100ms": 0
+      },
+      "2": {
+        "n": 160,
+        "clean": 150,
+        "certified_100ms": 3
+      },
+      "3": {
+        "n": 160,
+        "clean": 160,
+        "certified_100ms": 159
+      },
+      "4": {
+        "n": 126,
+        "clean": 93,
+        "certified_100ms": 29
+      }
+    }
+  },
+  "twelve_feature": {
+    "records": 892,
+    "malicious": 446,
+    "benign": 446,
+    "clean_detected": 403,
+    "false_positives": 8,
+    "infinite_malicious": 27,
+    "curves": {
+      "10000": {
+        "radius": 401,
+        "fixed_radius": 402,
+        "split_radius": 402
+      },
+      "50000": {
+        "radius": 360,
+        "fixed_radius": 388,
+        "split_radius": 374
+      },
+      "100000": {
+        "radius": 193,
+        "fixed_radius": 372,
+        "split_radius": 199
+      },
+      "200000": {
+        "radius": 42,
+        "fixed_radius": 347,
+        "split_radius": 48
+      },
+      "500000": {
+        "radius": 27,
+        "fixed_radius": 316,
+        "split_radius": 27
+      },
+      "1000000": {
+        "radius": 27,
+        "fixed_radius": 187,
+        "split_radius": 27
+      }
+    },
+    "detected_runtime_ms": {
+      "n": 411,
+      "median": 7.7781250001862645,
+      "p95": 17.717541486490518
+    },
+    "categories": {
+      "0": {
+        "n": 196,
+        "clean": 1,
+        "certified_100ms": 0
+      },
+      "1": {
+        "n": 250,
+        "clean": 7,
+        "certified_100ms": 0
+      },
+      "2": {
+        "n": 160,
+        "clean": 150,
+        "certified_100ms": 3
+      },
+      "3": {
+        "n": 160,
+        "clean": 160,
+        "certified_100ms": 158
+      },
+      "4": {
+        "n": 126,
+        "clean": 93,
+        "certified_100ms": 32
+      }
+    }
+  },
+  "paired_certificate_changes": {
+    "10000": {
+      "newly_certified": 6,
+      "lost_certificates": 10
+    },
+    "50000": {
+      "newly_certified": 12,
+      "lost_certificates": 16
+    },
+    "100000": {
+      "newly_certified": 6,
+      "lost_certificates": 8
+    },
+    "200000": {
+      "newly_certified": 1,
+      "lost_certificates": 12
+    },
+    "500000": {
+      "newly_certified": 1,
+      "lost_certificates": 0
+    },
+    "1000000": {
+      "newly_certified": 1,
+      "lost_certificates": 0
+    }
+  },
+  "finite_detected_malicious_witnesses_replayed": 375
+}

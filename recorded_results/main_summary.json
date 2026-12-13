@@ -1,0 +1,1802 @@
+[
+  {
+    "dataset": "CICDOH20",
+    "tau": 100000,
+    "seed": 17,
+    "variant": "standard",
+    "training_flows": 6925,
+    "validation_benign": 685,
+    "validation_fpr": 0.008759124087591242,
+    "alarm_score": 1354346,
+    "trees": 32,
+    "depth": 6,
+    "records": 864,
+    "batch_seconds": 0.7794377089594491,
+    "test_tpr": 1.0,
+    "test_fpr": 0.0223463687150838,
+    "median_ms": 3.8301669992506504,
+    "p95_ms": 19.06410007213708,
+    "curves": {
+      "0": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.05": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.1": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.25": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.5": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "1": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "2": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "4": {
+        "radius": 0.9960474308300395,
+        "fixed_radius": 1.0,
+        "split_radius": 0.9980237154150198
+      }
+    }
+  },
+  {
+    "dataset": "CICDOH20",
+    "tau": 100000,
+    "seed": 29,
+    "variant": "standard",
+    "training_flows": 6925,
+    "validation_benign": 685,
+    "validation_fpr": 0.008759124087591242,
+    "alarm_score": 1343664,
+    "trees": 32,
+    "depth": 6,
+    "records": 864,
+    "batch_seconds": 0.8038302080240101,
+    "test_tpr": 1.0,
+    "test_fpr": 0.0223463687150838,
+    "median_ms": 4.02531199506484,
+    "p95_ms": 19.95626880961934,
+    "curves": {
+      "0": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.05": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.1": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.25": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.5": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "1": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "2": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "4": {
+        "radius": 0.9980237154150198,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      }
+    }
+  },
+  {
+    "dataset": "CICDOH20",
+    "tau": 100000,
+    "seed": 43,
+    "variant": "standard",
+    "training_flows": 6925,
+    "validation_benign": 685,
+    "validation_fpr": 0.008759124087591242,
+    "alarm_score": 1346727,
+    "trees": 32,
+    "depth": 6,
+    "records": 864,
+    "batch_seconds": 0.7930380000034347,
+    "test_tpr": 1.0,
+    "test_fpr": 0.019553072625698324,
+    "median_ms": 3.9307079860009253,
+    "p95_ms": 20.398768826271404,
+    "curves": {
+      "0": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.05": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.1": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.25": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.5": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "1": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "2": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "4": {
+        "radius": 0.9960474308300395,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      }
+    }
+  },
+  {
+    "dataset": "CICDOH20",
+    "tau": 1000000,
+    "seed": 17,
+    "variant": "standard",
+    "training_flows": 3918,
+    "validation_benign": 685,
+    "validation_fpr": 0.008759124087591242,
+    "alarm_score": 119533,
+    "trees": 32,
+    "depth": 6,
+    "records": 864,
+    "batch_seconds": 0.5421149169560522,
+    "test_tpr": 1.0,
+    "test_fpr": 0.008379888268156424,
+    "median_ms": 2.4001454876270145,
+    "p95_ms": 13.14371695043519,
+    "curves": {
+      "0": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.05": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.1": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.25": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.5": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "1": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "2": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "4": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      }
+    }
+  },
+  {
+    "dataset": "CICDOH20",
+    "tau": 1000000,
+    "seed": 29,
+    "variant": "standard",
+    "training_flows": 3918,
+    "validation_benign": 685,
+    "validation_fpr": 0.00583941605839416,
+    "alarm_score": 122804,
+    "trees": 32,
+    "depth": 6,
+    "records": 864,
+    "batch_seconds": 0.6249194170231931,
+    "test_tpr": 1.0,
+    "test_fpr": 0.0111731843575419,
+    "median_ms": 3.8781255134381354,
+    "p95_ms": 13.573166923015371,
+    "curves": {
+      "0": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.05": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.1": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.25": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.5": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "1": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "2": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "4": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      }
+    }
+  },
+  {
+    "dataset": "CICDOH20",
+    "tau": 1000000,
+    "seed": 43,
+    "variant": "standard",
+    "training_flows": 3918,
+    "validation_benign": 685,
+    "validation_fpr": 0.00583941605839416,
+    "alarm_score": 155493,
+    "trees": 32,
+    "depth": 6,
+    "records": 864,
+    "batch_seconds": 0.5176764160278253,
+    "test_tpr": 1.0,
+    "test_fpr": 0.0111731843575419,
+    "median_ms": 2.424020494800061,
+    "p95_ms": 12.444433997734448,
+    "curves": {
+      "0": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.05": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.1": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.25": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.5": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "1": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "2": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "4": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      }
+    }
+  },
+  {
+    "dataset": "CICDOH20",
+    "tau": 5000000,
+    "seed": 17,
+    "variant": "standard",
+    "training_flows": 3918,
+    "validation_benign": 685,
+    "validation_fpr": 0.008759124087591242,
+    "alarm_score": 119533,
+    "trees": 32,
+    "depth": 6,
+    "records": 864,
+    "batch_seconds": 0.5249166670255363,
+    "test_tpr": 1.0,
+    "test_fpr": 0.008379888268156424,
+    "median_ms": 2.4505409819539636,
+    "p95_ms": 12.715489338734185,
+    "curves": {
+      "0": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.05": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.1": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.25": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.5": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "1": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "2": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "4": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      }
+    }
+  },
+  {
+    "dataset": "CICDOH20",
+    "tau": 5000000,
+    "seed": 29,
+    "variant": "standard",
+    "training_flows": 3918,
+    "validation_benign": 685,
+    "validation_fpr": 0.00583941605839416,
+    "alarm_score": 122804,
+    "trees": 32,
+    "depth": 6,
+    "records": 864,
+    "batch_seconds": 0.6196933330502361,
+    "test_tpr": 1.0,
+    "test_fpr": 0.0111731843575419,
+    "median_ms": 3.815708012552932,
+    "p95_ms": 13.40740894374903,
+    "curves": {
+      "0": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.05": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.1": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.25": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.5": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "1": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "2": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "4": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      }
+    }
+  },
+  {
+    "dataset": "CICDOH20",
+    "tau": 5000000,
+    "seed": 43,
+    "variant": "standard",
+    "training_flows": 3918,
+    "validation_benign": 685,
+    "validation_fpr": 0.00583941605839416,
+    "alarm_score": 155493,
+    "trees": 32,
+    "depth": 6,
+    "records": 864,
+    "batch_seconds": 0.5181723750429228,
+    "test_tpr": 1.0,
+    "test_fpr": 0.0111731843575419,
+    "median_ms": 2.5430000096093863,
+    "p95_ms": 12.301312456838781,
+    "curves": {
+      "0": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.05": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.1": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.25": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.5": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "1": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "2": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "4": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      }
+    }
+  },
+  {
+    "dataset": "CICDOH20",
+    "tau": 15000000,
+    "seed": 17,
+    "variant": "standard",
+    "training_flows": 3918,
+    "validation_benign": 685,
+    "validation_fpr": 0.008759124087591242,
+    "alarm_score": 119533,
+    "trees": 32,
+    "depth": 6,
+    "records": 864,
+    "batch_seconds": 0.5231276249978691,
+    "test_tpr": 1.0,
+    "test_fpr": 0.008379888268156424,
+    "median_ms": 2.434979483950883,
+    "p95_ms": 12.898073150427061,
+    "curves": {
+      "0": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.05": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.1": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.25": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.5": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "1": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "2": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "4": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      }
+    }
+  },
+  {
+    "dataset": "CICDOH20",
+    "tau": 15000000,
+    "seed": 29,
+    "variant": "standard",
+    "training_flows": 3918,
+    "validation_benign": 685,
+    "validation_fpr": 0.00583941605839416,
+    "alarm_score": 122804,
+    "trees": 32,
+    "depth": 6,
+    "records": 864,
+    "batch_seconds": 0.6199551669997163,
+    "test_tpr": 1.0,
+    "test_fpr": 0.0111731843575419,
+    "median_ms": 3.8196670066099614,
+    "p95_ms": 13.415333078592077,
+    "curves": {
+      "0": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.05": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.1": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.25": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.5": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "1": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "2": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "4": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      }
+    }
+  },
+  {
+    "dataset": "CICDOH20",
+    "tau": 15000000,
+    "seed": 43,
+    "variant": "standard",
+    "training_flows": 3918,
+    "validation_benign": 685,
+    "validation_fpr": 0.00583941605839416,
+    "alarm_score": 155493,
+    "trees": 32,
+    "depth": 6,
+    "records": 864,
+    "batch_seconds": 0.5157893750001676,
+    "test_tpr": 1.0,
+    "test_fpr": 0.0111731843575419,
+    "median_ms": 2.4148329976014793,
+    "p95_ms": 12.312801674124767,
+    "curves": {
+      "0": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.05": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.1": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.25": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.5": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "1": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "2": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "4": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      }
+    }
+  },
+  {
+    "dataset": "CICDOH20",
+    "tau": 30000000,
+    "seed": 17,
+    "variant": "standard",
+    "training_flows": 3918,
+    "validation_benign": 685,
+    "validation_fpr": 0.008759124087591242,
+    "alarm_score": 119533,
+    "trees": 32,
+    "depth": 6,
+    "records": 864,
+    "batch_seconds": 0.5399019159958698,
+    "test_tpr": 1.0,
+    "test_fpr": 0.008379888268156424,
+    "median_ms": 2.418312506051734,
+    "p95_ms": 13.21469108224846,
+    "curves": {
+      "0": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.05": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.1": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.25": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.5": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "1": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "2": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "4": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      }
+    }
+  },
+  {
+    "dataset": "CICDOH20",
+    "tau": 30000000,
+    "seed": 29,
+    "variant": "standard",
+    "training_flows": 3918,
+    "validation_benign": 685,
+    "validation_fpr": 0.00583941605839416,
+    "alarm_score": 122804,
+    "trees": 32,
+    "depth": 6,
+    "records": 864,
+    "batch_seconds": 0.6220293330261484,
+    "test_tpr": 1.0,
+    "test_fpr": 0.0111731843575419,
+    "median_ms": 3.7571874854620546,
+    "p95_ms": 13.910310811479574,
+    "curves": {
+      "0": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.05": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.1": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.25": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.5": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "1": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "2": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "4": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      }
+    }
+  },
+  {
+    "dataset": "CICDOH20",
+    "tau": 30000000,
+    "seed": 43,
+    "variant": "standard",
+    "training_flows": 3918,
+    "validation_benign": 685,
+    "validation_fpr": 0.00583941605839416,
+    "alarm_score": 155493,
+    "trees": 32,
+    "depth": 6,
+    "records": 864,
+    "batch_seconds": 0.5198127909679897,
+    "test_tpr": 1.0,
+    "test_fpr": 0.0111731843575419,
+    "median_ms": 2.4653334985487163,
+    "p95_ms": 12.215691054007037,
+    "curves": {
+      "0": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.05": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.1": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.25": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "0.5": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "1": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "2": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      },
+      "4": {
+        "radius": 1.0,
+        "fixed_radius": 1.0,
+        "split_radius": 1.0
+      }
+    }
+  },
+  {
+    "dataset": "TIISSRC23",
+    "tau": 100000,
+    "seed": 17,
+    "variant": "standard",
+    "training_flows": 4986,
+    "validation_benign": 390,
+    "validation_fpr": 0.007692307692307693,
+    "alarm_score": 1739231,
+    "trees": 32,
+    "depth": 6,
+    "records": 819,
+    "batch_seconds": 0.5569722090149298,
+    "test_tpr": 0.925207756232687,
+    "test_fpr": 0.002183406113537118,
+    "median_ms": 6.129875022452325,
+    "p95_ms": 11.778732674429182,
+    "curves": {
+      "0": {
+        "radius": 0.925207756232687,
+        "fixed_radius": 0.925207756232687,
+        "split_radius": 0.925207756232687
+      },
+      "0.05": {
+        "radius": 0.9224376731301939,
+        "fixed_radius": 0.9224376731301939,
+        "split_radius": 0.925207756232687
+      },
+      "0.1": {
+        "radius": 0.9196675900277008,
+        "fixed_radius": 0.9224376731301939,
+        "split_radius": 0.9224376731301939
+      },
+      "0.25": {
+        "radius": 0.9113573407202216,
+        "fixed_radius": 0.9196675900277008,
+        "split_radius": 0.9168975069252078
+      },
+      "0.5": {
+        "radius": 0.8088642659279779,
+        "fixed_radius": 0.9141274238227147,
+        "split_radius": 0.817174515235457
+      },
+      "1": {
+        "radius": 0.11634349030470914,
+        "fixed_radius": 0.9113573407202216,
+        "split_radius": 0.11634349030470914
+      },
+      "2": {
+        "radius": 0.09141274238227147,
+        "fixed_radius": 0.9085872576177285,
+        "split_radius": 0.0997229916897507
+      },
+      "4": {
+        "radius": 0.013850415512465374,
+        "fixed_radius": 0.9030470914127424,
+        "split_radius": 0.055401662049861494
+      }
+    }
+  },
+  {
+    "dataset": "TIISSRC23",
+    "tau": 100000,
+    "seed": 29,
+    "variant": "standard",
+    "training_flows": 4986,
+    "validation_benign": 390,
+    "validation_fpr": 0.007692307692307693,
+    "alarm_score": 1700498,
+    "trees": 32,
+    "depth": 6,
+    "records": 819,
+    "batch_seconds": 0.562556124990806,
+    "test_tpr": 0.925207756232687,
+    "test_fpr": 0.002183406113537118,
+    "median_ms": 6.414957984816283,
+    "p95_ms": 12.114687787834544,
+    "curves": {
+      "0": {
+        "radius": 0.925207756232687,
+        "fixed_radius": 0.925207756232687,
+        "split_radius": 0.925207756232687
+      },
+      "0.05": {
+        "radius": 0.925207756232687,
+        "fixed_radius": 0.925207756232687,
+        "split_radius": 0.925207756232687
+      },
+      "0.1": {
+        "radius": 0.9224376731301939,
+        "fixed_radius": 0.925207756232687,
+        "split_radius": 0.9224376731301939
+      },
+      "0.25": {
+        "radius": 0.9168975069252078,
+        "fixed_radius": 0.925207756232687,
+        "split_radius": 0.9168975069252078
+      },
+      "0.5": {
+        "radius": 0.817174515235457,
+        "fixed_radius": 0.9224376731301939,
+        "split_radius": 0.8199445983379502
+      },
+      "1": {
+        "radius": 0.11911357340720222,
+        "fixed_radius": 0.9168975069252078,
+        "split_radius": 0.11911357340720222
+      },
+      "2": {
+        "radius": 0.11080332409972299,
+        "fixed_radius": 0.9058171745152355,
+        "split_radius": 0.11080332409972299
+      },
+      "4": {
+        "radius": 0.11080332409972299,
+        "fixed_radius": 0.8836565096952909,
+        "split_radius": 0.11080332409972299
+      }
+    }
+  },
+  {
+    "dataset": "TIISSRC23",
+    "tau": 100000,
+    "seed": 43,
+    "variant": "standard",
+    "training_flows": 4986,
+    "validation_benign": 390,
+    "validation_fpr": 0.007692307692307693,
+    "alarm_score": 1586529,
+    "trees": 32,
+    "depth": 6,
+    "records": 819,
+    "batch_seconds": 0.5419281250215136,
+    "test_tpr": 0.9418282548476454,
+    "test_fpr": 0.008733624454148471,
+    "median_ms": 6.1694999458268285,
+    "p95_ms": 11.76990857929922,
+    "curves": {
+      "0": {
+        "radius": 0.9418282548476454,
+        "fixed_radius": 0.9418282548476454,
+        "split_radius": 0.9418282548476454
+      },
+      "0.05": {
+        "radius": 0.9418282548476454,
+        "fixed_radius": 0.9418282548476454,
+        "split_radius": 0.9418282548476454
+      },
+      "0.1": {
+        "radius": 0.9362880886426593,
+        "fixed_radius": 0.9418282548476454,
+        "split_radius": 0.9362880886426593
+      },
+      "0.25": {
+        "radius": 0.9196675900277008,
+        "fixed_radius": 0.9390581717451524,
+        "split_radius": 0.9224376731301939
+      },
+      "0.5": {
+        "radius": 0.8199445983379502,
+        "fixed_radius": 0.9335180055401662,
+        "split_radius": 0.8282548476454293
+      },
+      "1": {
+        "radius": 0.1329639889196676,
+        "fixed_radius": 0.9307479224376731,
+        "split_radius": 0.13573407202216067
+      },
+      "2": {
+        "radius": 0.11357340720221606,
+        "fixed_radius": 0.9196675900277008,
+        "split_radius": 0.11911357340720222
+      },
+      "4": {
+        "radius": 0.11080332409972299,
+        "fixed_radius": 0.9085872576177285,
+        "split_radius": 0.11080332409972299
+      }
+    }
+  },
+  {
+    "dataset": "TIISSRC23",
+    "tau": 1000000,
+    "seed": 17,
+    "variant": "standard",
+    "training_flows": 3235,
+    "validation_benign": 390,
+    "validation_fpr": 0.007692307692307693,
+    "alarm_score": 1791635,
+    "trees": 32,
+    "depth": 6,
+    "records": 819,
+    "batch_seconds": 0.5112065420253202,
+    "test_tpr": 0.853185595567867,
+    "test_fpr": 0.017467248908296942,
+    "median_ms": 5.597208975814283,
+    "p95_ms": 10.059758601710191,
+    "curves": {
+      "0": {
+        "radius": 0.853185595567867,
+        "fixed_radius": 0.853185595567867,
+        "split_radius": 0.853185595567867
+      },
+      "0.05": {
+        "radius": 0.7977839335180056,
+        "fixed_radius": 0.7977839335180056,
+        "split_radius": 0.853185595567867
+      },
+      "0.1": {
+        "radius": 0.7313019390581718,
+        "fixed_radius": 0.7313019390581718,
+        "split_radius": 0.853185595567867
+      },
+      "0.25": {
+        "radius": 0.5789473684210527,
+        "fixed_radius": 0.5789473684210527,
+        "split_radius": 0.853185595567867
+      },
+      "0.5": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.853185595567867
+      },
+      "1": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.5484764542936288
+      },
+      "2": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.5484764542936288
+      },
+      "4": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.5484764542936288
+      }
+    }
+  },
+  {
+    "dataset": "TIISSRC23",
+    "tau": 1000000,
+    "seed": 29,
+    "variant": "standard",
+    "training_flows": 3235,
+    "validation_benign": 390,
+    "validation_fpr": 0.007692307692307693,
+    "alarm_score": 1836713,
+    "trees": 32,
+    "depth": 6,
+    "records": 819,
+    "batch_seconds": 0.5101235409965739,
+    "test_tpr": 0.817174515235457,
+    "test_fpr": 0.017467248908296942,
+    "median_ms": 5.161041975952685,
+    "p95_ms": 10.485808370867739,
+    "curves": {
+      "0": {
+        "radius": 0.817174515235457,
+        "fixed_radius": 0.817174515235457,
+        "split_radius": 0.817174515235457
+      },
+      "0.05": {
+        "radius": 0.775623268698061,
+        "fixed_radius": 0.775623268698061,
+        "split_radius": 0.817174515235457
+      },
+      "0.1": {
+        "radius": 0.7146814404432132,
+        "fixed_radius": 0.7146814404432132,
+        "split_radius": 0.817174515235457
+      },
+      "0.25": {
+        "radius": 0.5623268698060941,
+        "fixed_radius": 0.5623268698060941,
+        "split_radius": 0.817174515235457
+      },
+      "0.5": {
+        "radius": 0.5373961218836565,
+        "fixed_radius": 0.5373961218836565,
+        "split_radius": 0.817174515235457
+      },
+      "1": {
+        "radius": 0.5373961218836565,
+        "fixed_radius": 0.5373961218836565,
+        "split_radius": 0.5457063711911357
+      },
+      "2": {
+        "radius": 0.5373961218836565,
+        "fixed_radius": 0.5373961218836565,
+        "split_radius": 0.5457063711911357
+      },
+      "4": {
+        "radius": 0.5373961218836565,
+        "fixed_radius": 0.5373961218836565,
+        "split_radius": 0.5457063711911357
+      }
+    }
+  },
+  {
+    "dataset": "TIISSRC23",
+    "tau": 1000000,
+    "seed": 43,
+    "variant": "standard",
+    "training_flows": 3235,
+    "validation_benign": 390,
+    "validation_fpr": 0.007692307692307693,
+    "alarm_score": 1743291,
+    "trees": 32,
+    "depth": 6,
+    "records": 819,
+    "batch_seconds": 0.5239388750051148,
+    "test_tpr": 0.8476454293628809,
+    "test_fpr": 0.017467248908296942,
+    "median_ms": 5.432750040199608,
+    "p95_ms": 10.673258593305928,
+    "curves": {
+      "0": {
+        "radius": 0.8476454293628809,
+        "fixed_radius": 0.8476454293628809,
+        "split_radius": 0.8476454293628809
+      },
+      "0.05": {
+        "radius": 0.8005540166204986,
+        "fixed_radius": 0.8005540166204986,
+        "split_radius": 0.8476454293628809
+      },
+      "0.1": {
+        "radius": 0.6842105263157895,
+        "fixed_radius": 0.6842105263157895,
+        "split_radius": 0.8476454293628809
+      },
+      "0.25": {
+        "radius": 0.5706371191135734,
+        "fixed_radius": 0.5706371191135734,
+        "split_radius": 0.8476454293628809
+      },
+      "0.5": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.8476454293628809
+      },
+      "1": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.5484764542936288
+      },
+      "2": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.5484764542936288
+      },
+      "4": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.5484764542936288
+      }
+    }
+  },
+  {
+    "dataset": "TIISSRC23",
+    "tau": 5000000,
+    "seed": 17,
+    "variant": "standard",
+    "training_flows": 3235,
+    "validation_benign": 390,
+    "validation_fpr": 0.007692307692307693,
+    "alarm_score": 1791635,
+    "trees": 32,
+    "depth": 6,
+    "records": 819,
+    "batch_seconds": 0.5160170000162907,
+    "test_tpr": 0.853185595567867,
+    "test_fpr": 0.017467248908296942,
+    "median_ms": 5.584166967310011,
+    "p95_ms": 10.172871075337751,
+    "curves": {
+      "0": {
+        "radius": 0.853185595567867,
+        "fixed_radius": 0.853185595567867,
+        "split_radius": 0.853185595567867
+      },
+      "0.05": {
+        "radius": 0.5789473684210527,
+        "fixed_radius": 0.5789473684210527,
+        "split_radius": 0.853185595567867
+      },
+      "0.1": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.853185595567867
+      },
+      "0.25": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.853185595567867
+      },
+      "0.5": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.853185595567867
+      },
+      "1": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.5484764542936288
+      },
+      "2": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.5484764542936288
+      },
+      "4": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.5484764542936288
+      }
+    }
+  },
+  {
+    "dataset": "TIISSRC23",
+    "tau": 5000000,
+    "seed": 29,
+    "variant": "standard",
+    "training_flows": 3235,
+    "validation_benign": 390,
+    "validation_fpr": 0.007692307692307693,
+    "alarm_score": 1836713,
+    "trees": 32,
+    "depth": 6,
+    "records": 819,
+    "batch_seconds": 0.5091336249606684,
+    "test_tpr": 0.817174515235457,
+    "test_fpr": 0.017467248908296942,
+    "median_ms": 5.146250012330711,
+    "p95_ms": 10.09626697632484,
+    "curves": {
+      "0": {
+        "radius": 0.817174515235457,
+        "fixed_radius": 0.817174515235457,
+        "split_radius": 0.817174515235457
+      },
+      "0.05": {
+        "radius": 0.5623268698060941,
+        "fixed_radius": 0.5623268698060941,
+        "split_radius": 0.817174515235457
+      },
+      "0.1": {
+        "radius": 0.5373961218836565,
+        "fixed_radius": 0.5373961218836565,
+        "split_radius": 0.817174515235457
+      },
+      "0.25": {
+        "radius": 0.5373961218836565,
+        "fixed_radius": 0.5373961218836565,
+        "split_radius": 0.817174515235457
+      },
+      "0.5": {
+        "radius": 0.5373961218836565,
+        "fixed_radius": 0.5373961218836565,
+        "split_radius": 0.817174515235457
+      },
+      "1": {
+        "radius": 0.5373961218836565,
+        "fixed_radius": 0.5373961218836565,
+        "split_radius": 0.5457063711911357
+      },
+      "2": {
+        "radius": 0.5373961218836565,
+        "fixed_radius": 0.5373961218836565,
+        "split_radius": 0.5457063711911357
+      },
+      "4": {
+        "radius": 0.5373961218836565,
+        "fixed_radius": 0.5373961218836565,
+        "split_radius": 0.5457063711911357
+      }
+    }
+  },
+  {
+    "dataset": "TIISSRC23",
+    "tau": 5000000,
+    "seed": 43,
+    "variant": "standard",
+    "training_flows": 3235,
+    "validation_benign": 390,
+    "validation_fpr": 0.007692307692307693,
+    "alarm_score": 1743291,
+    "trees": 32,
+    "depth": 6,
+    "records": 819,
+    "batch_seconds": 0.5079801669926383,
+    "test_tpr": 0.8476454293628809,
+    "test_fpr": 0.017467248908296942,
+    "median_ms": 5.360334005672485,
+    "p95_ms": 10.525316378334535,
+    "curves": {
+      "0": {
+        "radius": 0.8476454293628809,
+        "fixed_radius": 0.8476454293628809,
+        "split_radius": 0.8476454293628809
+      },
+      "0.05": {
+        "radius": 0.5706371191135734,
+        "fixed_radius": 0.5706371191135734,
+        "split_radius": 0.8476454293628809
+      },
+      "0.1": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.8476454293628809
+      },
+      "0.25": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.8476454293628809
+      },
+      "0.5": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.8476454293628809
+      },
+      "1": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.5484764542936288
+      },
+      "2": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.5484764542936288
+      },
+      "4": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.5484764542936288
+      }
+    }
+  },
+  {
+    "dataset": "TIISSRC23",
+    "tau": 15000000,
+    "seed": 17,
+    "variant": "standard",
+    "training_flows": 3235,
+    "validation_benign": 390,
+    "validation_fpr": 0.007692307692307693,
+    "alarm_score": 1791635,
+    "trees": 32,
+    "depth": 6,
+    "records": 819,
+    "batch_seconds": 0.5151367909857072,
+    "test_tpr": 0.853185595567867,
+    "test_fpr": 0.017467248908296942,
+    "median_ms": 5.603707977570593,
+    "p95_ms": 10.303724708501244,
+    "curves": {
+      "0": {
+        "radius": 0.853185595567867,
+        "fixed_radius": 0.853185595567867,
+        "split_radius": 0.853185595567867
+      },
+      "0.05": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.853185595567867
+      },
+      "0.1": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.853185595567867
+      },
+      "0.25": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.853185595567867
+      },
+      "0.5": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.853185595567867
+      },
+      "1": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.5484764542936288
+      },
+      "2": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.5484764542936288
+      },
+      "4": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.5484764542936288
+      }
+    }
+  },
+  {
+    "dataset": "TIISSRC23",
+    "tau": 15000000,
+    "seed": 29,
+    "variant": "standard",
+    "training_flows": 3235,
+    "validation_benign": 390,
+    "validation_fpr": 0.007692307692307693,
+    "alarm_score": 1836713,
+    "trees": 32,
+    "depth": 6,
+    "records": 819,
+    "batch_seconds": 0.5163519160123542,
+    "test_tpr": 0.817174515235457,
+    "test_fpr": 0.017467248908296942,
+    "median_ms": 5.210291012190282,
+    "p95_ms": 10.320195811800657,
+    "curves": {
+      "0": {
+        "radius": 0.817174515235457,
+        "fixed_radius": 0.817174515235457,
+        "split_radius": 0.817174515235457
+      },
+      "0.05": {
+        "radius": 0.5373961218836565,
+        "fixed_radius": 0.5373961218836565,
+        "split_radius": 0.817174515235457
+      },
+      "0.1": {
+        "radius": 0.5373961218836565,
+        "fixed_radius": 0.5373961218836565,
+        "split_radius": 0.817174515235457
+      },
+      "0.25": {
+        "radius": 0.5373961218836565,
+        "fixed_radius": 0.5373961218836565,
+        "split_radius": 0.817174515235457
+      },
+      "0.5": {
+        "radius": 0.5373961218836565,
+        "fixed_radius": 0.5373961218836565,
+        "split_radius": 0.817174515235457
+      },
+      "1": {
+        "radius": 0.5373961218836565,
+        "fixed_radius": 0.5373961218836565,
+        "split_radius": 0.5457063711911357
+      },
+      "2": {
+        "radius": 0.5373961218836565,
+        "fixed_radius": 0.5373961218836565,
+        "split_radius": 0.5457063711911357
+      },
+      "4": {
+        "radius": 0.5373961218836565,
+        "fixed_radius": 0.5373961218836565,
+        "split_radius": 0.5457063711911357
+      }
+    }
+  },
+  {
+    "dataset": "TIISSRC23",
+    "tau": 15000000,
+    "seed": 43,
+    "variant": "standard",
+    "training_flows": 3235,
+    "validation_benign": 390,
+    "validation_fpr": 0.007692307692307693,
+    "alarm_score": 1743291,
+    "trees": 32,
+    "depth": 6,
+    "records": 819,
+    "batch_seconds": 0.5067946250201203,
+    "test_tpr": 0.8476454293628809,
+    "test_fpr": 0.017467248908296942,
+    "median_ms": 5.384166957810521,
+    "p95_ms": 10.46641692519188,
+    "curves": {
+      "0": {
+        "radius": 0.8476454293628809,
+        "fixed_radius": 0.8476454293628809,
+        "split_radius": 0.8476454293628809
+      },
+      "0.05": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.8476454293628809
+      },
+      "0.1": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.8476454293628809
+      },
+      "0.25": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.8476454293628809
+      },
+      "0.5": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.8476454293628809
+      },
+      "1": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.5484764542936288
+      },
+      "2": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.5484764542936288
+      },
+      "4": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.5484764542936288
+      }
+    }
+  },
+  {
+    "dataset": "TIISSRC23",
+    "tau": 30000000,
+    "seed": 17,
+    "variant": "standard",
+    "training_flows": 3235,
+    "validation_benign": 390,
+    "validation_fpr": 0.007692307692307693,
+    "alarm_score": 1791635,
+    "trees": 32,
+    "depth": 6,
+    "records": 819,
+    "batch_seconds": 0.5147507079527713,
+    "test_tpr": 0.853185595567867,
+    "test_fpr": 0.017467248908296942,
+    "median_ms": 5.556166986934841,
+    "p95_ms": 10.37928297882898,
+    "curves": {
+      "0": {
+        "radius": 0.853185595567867,
+        "fixed_radius": 0.853185595567867,
+        "split_radius": 0.853185595567867
+      },
+      "0.05": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.853185595567867
+      },
+      "0.1": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.853185595567867
+      },
+      "0.25": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.853185595567867
+      },
+      "0.5": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.853185595567867
+      },
+      "1": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.5484764542936288
+      },
+      "2": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.5484764542936288
+      },
+      "4": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.5484764542936288
+      }
+    }
+  },
+  {
+    "dataset": "TIISSRC23",
+    "tau": 30000000,
+    "seed": 29,
+    "variant": "standard",
+    "training_flows": 3235,
+    "validation_benign": 390,
+    "validation_fpr": 0.007692307692307693,
+    "alarm_score": 1836713,
+    "trees": 32,
+    "depth": 6,
+    "records": 819,
+    "batch_seconds": 0.5096357499714941,
+    "test_tpr": 0.817174515235457,
+    "test_fpr": 0.017467248908296942,
+    "median_ms": 5.212375021073967,
+    "p95_ms": 9.959278581663964,
+    "curves": {
+      "0": {
+        "radius": 0.817174515235457,
+        "fixed_radius": 0.817174515235457,
+        "split_radius": 0.817174515235457
+      },
+      "0.05": {
+        "radius": 0.5373961218836565,
+        "fixed_radius": 0.5373961218836565,
+        "split_radius": 0.817174515235457
+      },
+      "0.1": {
+        "radius": 0.5373961218836565,
+        "fixed_radius": 0.5373961218836565,
+        "split_radius": 0.817174515235457
+      },
+      "0.25": {
+        "radius": 0.5373961218836565,
+        "fixed_radius": 0.5373961218836565,
+        "split_radius": 0.817174515235457
+      },
+      "0.5": {
+        "radius": 0.5373961218836565,
+        "fixed_radius": 0.5373961218836565,
+        "split_radius": 0.817174515235457
+      },
+      "1": {
+        "radius": 0.5373961218836565,
+        "fixed_radius": 0.5373961218836565,
+        "split_radius": 0.5457063711911357
+      },
+      "2": {
+        "radius": 0.5373961218836565,
+        "fixed_radius": 0.5373961218836565,
+        "split_radius": 0.5457063711911357
+      },
+      "4": {
+        "radius": 0.5373961218836565,
+        "fixed_radius": 0.5373961218836565,
+        "split_radius": 0.5457063711911357
+      }
+    }
+  },
+  {
+    "dataset": "TIISSRC23",
+    "tau": 30000000,
+    "seed": 43,
+    "variant": "standard",
+    "training_flows": 3235,
+    "validation_benign": 390,
+    "validation_fpr": 0.007692307692307693,
+    "alarm_score": 1743291,
+    "trees": 32,
+    "depth": 6,
+    "records": 819,
+    "batch_seconds": 0.5253635839908384,
+    "test_tpr": 0.8476454293628809,
+    "test_fpr": 0.017467248908296942,
+    "median_ms": 5.42012503137812,
+    "p95_ms": 10.48916248255408,
+    "curves": {
+      "0": {
+        "radius": 0.8476454293628809,
+        "fixed_radius": 0.8476454293628809,
+        "split_radius": 0.8476454293628809
+      },
+      "0.05": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.8476454293628809
+      },
+      "0.1": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.8476454293628809
+      },
+      "0.25": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.8476454293628809
+      },
+      "0.5": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.8476454293628809
+      },
+      "1": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.5484764542936288
+      },
+      "2": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.5484764542936288
+      },
+      "4": {
+        "radius": 0.5484764542936288,
+        "fixed_radius": 0.5484764542936288,
+        "split_radius": 0.5484764542936288
+      }
+    }
+  }
+]

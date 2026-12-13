@@ -1,0 +1,50 @@
+{
+  "selection": "first per class by sha256(flowbound-milp-v1 + id), no length truncation",
+  "per_class": 12,
+  "ids": [
+    "71cedf61cad525c7ac83a4010a53bb3d81a5026891457cab6de76a9dc9b5100d",
+    "90deee6187e6cfd087f3acfd58393fe7a2172ca9f185e293502a4d6c8f5b0119",
+    "b276e5776d9a3a538c743159678d8ea25e220db74747c001374dc207cd7d0675",
+    "e4257f2b6d1f2c876f3e3835bdf86fa53335a145cfe4475d3494dcd4af0eac0f",
+    "11b37291873f29a90ae193291ad4e61bd1a48935d26fd8b84ce514c9aad1f084",
+    "19bf74d6614ac0c57e89c9cdaf773aeebc11d3ee7b036b740fbc6a48dd2de8f5",
+    "f6a52d3eec128df2952492baace9b4f106cd25371b5a2fd225d1812814dab212",
+    "1b3d2c77c0c3075bc7fd2bf27ff276e15a9b3676b420679fa2ecc995df64dd9f",
+    "e297273e86234cc295c6ee7642c34dfcfcd49fca4c4984f7674179dd6d98e587",
+    "0c9f20cc5ebe17996425ff1aa76407bccbab47d1c3d32c5ac6af5d1c2adfc843",
+    "97ed318042fc443e7feaea3a23aef23df224d0f576ea546957140afe53bcee95",
+    "ee534208dc0a2cb9cfe4ed80563e53cd01164016748fa34cb4b1848da4842f82",
+    "2ab2126880a35dc0183589c2b9948dbbd2bf5f3958fbb852bf3a744b295f2541",
+    "5e6e9bc5cfe66ee9a9961e8d502c851e87a15d3d704711792586c81de5d002ed",
+    "fb4efc6a92246dbf3193e02c376ec2ea4ca3ee1a2ee8d218e31ed0777c14a1a4",
+    "213896e96b47590890055d0ba6092f39cc027373b7785eb48e5ed7458bad1463",
+    "f33d49ec391cede7c1659f76d062df4469023a84275d231247b3f75cb063f1cb",
+    "8c2067e15de797c8de65b4eb7685d59be99cd2265893fd38d9df443abe5cd94e",
+    "36a6c493895cc49e19fcd28158fe8f4e5a9d213d559c440de38bae2fbe724d9e",
+    "445e61c07861cd3e48d35c48782f5158bf4b9d2c1026aaf94b0145f5e47d55dc",
+    "ad52ffdccbacce5063adb738751a89bec5bc31d2876b13f18fe478de94f7a904",
+    "4302838d71adef735d436c829ea98591f45f6509b1016b26b72b90f53bad3dfb",
+    "df3af81991ec96335acf3d49ec224352a7752f45d42a97153dce815f50478ffa",
+    "37fb78954301c4b4585fb4ea6276c6c67d871723dbd2c13f72da4978f45ee1f8"
+  ],
+  "timeouts_us": [
+    100000,
+    5000000
+  ],
+  "workers": 2,
+  "solver_time_limit_seconds": 20.0,
+  "scipy": "1.11.4",
+  "python": "3.12.1 (v3.12.1:2305ca5144, Dec  7 2023, 17:23:38) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "platform": "macOS-14.8.1-arm64-arm-64bit",
+  "input_sha256": {
+    "data/processed/TIISSRC23.json": "e2db741d2c94fd63e4be515cefb1d00d46975c478c5a6b49b07ffdd50926d6ae",
+    "recorded_results/models/TIISSRC23_100000_17_standard.npz": "27577b62e56b240460511094be334a409cc75998e5399dd9d0a8de402da1c7fb",
+    "recorded_results/models/TIISSRC23_5000000_17_standard.npz": "e3c6d75e08748ac8169466bb9e5a86e2420e2aef797fb57718a1491bf58e0a5b"
+  },
+  "requested_limit_note": "HiGHS time limit is soft; actual construction, optimizer, and total elapsed times are recorded separately.",
+  "source_sha256": {
+    "flowbound/milp.py": "d6ca1146c24468d1946be3c5f9105a090f70331a67f5ed771c0f923dadd81601",
+    "run_solver.py": "2b5fddcb0ac81f73c0e9de2b0366c4e4e29a5331e066330fbf1d0da1134a4402",
+    "tests/test_milp.py": "5896c888a8a240f66e25b48630ad0263ca1fb6a2cc0fe0dd2411c47884d1e7b7"
+  }
+}

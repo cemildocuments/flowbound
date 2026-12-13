@@ -1,0 +1,62 @@
+{
+  "family": "rf",
+  "augmented": false,
+  "seed": 29,
+  "train_timeout_us": 100000,
+  "training_records": 4716,
+  "validation_fpr": 0.009174311926605505,
+  "validation_benign": 327,
+  "alarm": 1454470,
+  "score_unit": 4.768444342717632e-07,
+  "score_offset": 0.0,
+  "fidelity": {
+    "records": 1583,
+    "label_disagreements": 0,
+    "max_score_error": 2.1153779188043398e-06,
+    "kendall_tau_b": 0.9999983756450719
+  },
+  "dataset": "TIISSRC23",
+  "split": 4,
+  "policy": "refit",
+  "key": "TIISSRC23_s4_rf_29_refit_100000",
+  "timeout_us": 100000,
+  "wall_seconds": 1.0844581249984913,
+  "malicious": 368,
+  "benign": 615,
+  "groups": 199,
+  "clean_detected": 360,
+  "false_positives": 7,
+  "infinite_radius": 3,
+  "curves": {
+    "10000": {
+      "radius": 357,
+      "fixed_radius": 359,
+      "split_radius": 358
+    },
+    "50000": {
+      "radius": 343,
+      "fixed_radius": 359,
+      "split_radius": 344
+    },
+    "100000": {
+      "radius": 158,
+      "fixed_radius": 358,
+      "split_radius": 158
+    },
+    "200000": {
+      "radius": 22,
+      "fixed_radius": 349,
+      "split_radius": 26
+    },
+    "500000": {
+      "radius": 21,
+      "fixed_radius": 309,
+      "split_radius": 21
+    },
+    "1000000": {
+      "radius": 21,
+      "fixed_radius": 178,
+      "split_radius": 21
+    }
+  }
+}

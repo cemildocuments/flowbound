@@ -1,0 +1,113 @@
+{
+  "datasets": [
+    "CICDOH20",
+    "TIISSRC23"
+  ],
+  "split": "original capture/connection-group assignment; unchanged train/valid/test IDs",
+  "timeouts_us": [
+    100000,
+    5000000
+  ],
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "arms": {
+    "full": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "static_only": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "duration_derived_only": [
+      8,
+      9,
+      10,
+      11
+    ]
+  },
+  "budgets_us": [
+    0,
+    10000,
+    50000,
+    100000,
+    200000,
+    500000,
+    1000000,
+    5000000
+  ],
+  "workers": 4,
+  "forest": {
+    "trees": 32,
+    "max_depth": 6,
+    "min_samples_leaf": 5,
+    "class_weight": "balanced",
+    "max_features": "sqrt of selected feature count"
+  },
+  "training_weight": "existing fragment count reciprocal; total weight one per transcript; no augmentation",
+  "calibration": "same validation benign transcript-max-score order statistic at 1% target, threshold one integer above descending score indexed floor(.01*n)",
+  "full_reuse": "all12 full model arrays+thresholds refitted and matched before reusing recorded outputs",
+  "duration_arm_caveat": "packet/byte rates retain indirect count/byte information; not a pure timing-information ablation",
+  "checks": {
+    "full_model_matches": 12,
+    "clean_decisions_replayed": 30294,
+    "witnesses_replayed": 6688,
+    "static_fixed_identity_checks": 10098,
+    "static_cut_identity_checks": 10098
+  },
+  "source_sha256": {
+    "data/processed/CICDOH20.json": "cf48e68e83ed1ac8882e832729dd9a640821b7656208c54b2d3f6249c1ab8552",
+    "recorded_results/CICDOH20_100000_17_standard.jsonl": "6c3202bd3204bd88ca5b3ee2be5e81197b1b3703a977a24cd6c461fc0faa261a",
+    "recorded_results/models/CICDOH20_100000_17_standard.npz": "6db8b6cb34d30eddc12c48680666276cc1498a4c82df9e6a54739fa6b1f0e461",
+    "recorded_results/CICDOH20_100000_29_standard.jsonl": "5e0ed0f166b9c17c4f67b20450bb230415176595689ba2fa69c0c7eee7058b66",
+    "recorded_results/models/CICDOH20_100000_29_standard.npz": "4b723b335a9caa65698853ca91996280919265c9ab7d7e5046a1a5ed5941ee16",
+    "recorded_results/CICDOH20_100000_43_standard.jsonl": "0546d4520ec0fe66f270f9302dc66381af3b84981d5be14d57a66351f9da1252",
+    "recorded_results/models/CICDOH20_100000_43_standard.npz": "19026262f8d8547f845d055f3e073c556b8af7b4a23b64237be7f11f2242a5ca",
+    "recorded_results/CICDOH20_5000000_17_standard.jsonl": "4c63534d2d672d5013cda88afd33b18232242936eb6a8b0c7a9e56f2a5d52dd6",
+    "recorded_results/models/CICDOH20_5000000_17_standard.npz": "8387738fe50d77f39d0eb0628bdcf4633d002b0e7d22cec573ac27c2edb10eff",
+    "recorded_results/CICDOH20_5000000_29_standard.jsonl": "6005de0a9aab063a5239c2225fb3e3a1677ca0b07522faa78c16c2fce4c1a03b",
+    "recorded_results/models/CICDOH20_5000000_29_standard.npz": "0909a1a5f6371da9ea1b143206defa50e2abd7c46feaffc907cf9f97c9ee0bf4",
+    "recorded_results/CICDOH20_5000000_43_standard.jsonl": "6808f325a9d36bcb2dfeed01b54cf43ecad1c7a2aa4220729ef2ed83ad8ad981",
+    "recorded_results/models/CICDOH20_5000000_43_standard.npz": "531078cedc29d5e4624a46e2fda981b24dafd82036701f693714e01e6cfc41fa",
+    "data/processed/TIISSRC23.json": "e2db741d2c94fd63e4be515cefb1d00d46975c478c5a6b49b07ffdd50926d6ae",
+    "recorded_results/TIISSRC23_100000_17_standard.jsonl": "e3cd4bf17030c9a52a8038fef22b72b597a1936fc79fb1292ac77e998d3f102f",
+    "recorded_results/models/TIISSRC23_100000_17_standard.npz": "27577b62e56b240460511094be334a409cc75998e5399dd9d0a8de402da1c7fb",
+    "recorded_results/TIISSRC23_100000_29_standard.jsonl": "2214efba732668b0b47a42e96ee697f0550ddb39fa7a69b2df9902c1bb4ff864",
+    "recorded_results/models/TIISSRC23_100000_29_standard.npz": "8c4ae37f1f7586927dacd6ad9b3796fd70d20704513cb7cc34675dfca1199866",
+    "recorded_results/TIISSRC23_100000_43_standard.jsonl": "5b8d6ed29043bec1bd0b46d3e15012fdb70967b39d8d70aba811b6050338d12f",
+    "recorded_results/models/TIISSRC23_100000_43_standard.npz": "a9792f367c4f6454dcc0b8ab56c9909c902f85f1b525da98b0eda86de8ab7fb6",
+    "recorded_results/TIISSRC23_5000000_17_standard.jsonl": "d984f0e2195860eba994f0c68551e50723aab54bbacb9ed6f70a3133d5bb31e2",
+    "recorded_results/models/TIISSRC23_5000000_17_standard.npz": "e3c6d75e08748ac8169466bb9e5a86e2420e2aef797fb57718a1491bf58e0a5b",
+    "recorded_results/TIISSRC23_5000000_29_standard.jsonl": "e581cb0b3ccc7142bc91106c5aa30618df23235fe7a9ce7f52be1bc5abd33b2e",
+    "recorded_results/models/TIISSRC23_5000000_29_standard.npz": "9b9ee92a62c3a75f052b1f05c555afd509cb7b159700b9d3bc2d63255cb2f4a5",
+    "recorded_results/TIISSRC23_5000000_43_standard.jsonl": "a42c267fc3abf959497b105fe85bd7844c3a6d658676a1045fe8a60c418e20ab",
+    "recorded_results/models/TIISSRC23_5000000_43_standard.npz": "93dccd2c73d3839f85e461d8f46cf96fc977aa90c7af6f3df6be363cf5ef0ae8"
+  },
+  "script_sha256": "4e18a3b67c94d518ba3a33ba1a47bd90f3e1d9be44b85500de4d7b9007331a09",
+  "python": "3.12.1 (v3.12.1:2305ca5144, Dec  7 2023, 17:23:38) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "platform": "macOS-14.8.1-arm64-arm-64bit",
+  "category_postprocessing": {
+    "script_sha256": "ed15fb4cdc79168733a22ffa125c8af10dc11bb230414d8cdff1c1ee5ff04db7",
+    "operation": "derive per-category counts from existing checked per-transcript records; no fitting, tuning or record changes"
+  },
+  "run_source_snapshot": "results/editorial/feature_ablation_run_source.txt"
+}

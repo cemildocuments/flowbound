@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite this software when reproducing or extending its experiments."
+title: "Certifying Idle-Timeout Tree Monitors under Gap Delay and Packet Buffering"
+type: software
+version: 3.0.0
+date-released: 2026-12-13
+license: MIT
+authors:
+  - family-names: Yavas
+    given-names: Cemil Emre
+    orcid: "https://orcid.org/0009-0006-9552-1731"
+    affiliation: "School of Computing, Georgia Southern University"
+    email: "cemil@fairesresearch.org"
+abstract: "Exact integer-time certification of specified idle-timeout tree monitors under noncompressing gap delay and ordered packet buffering. Separate implementations cover direction masks and scheduling slack for 12 duration-reducible features, buffering for those 12 features, and a 13th maximum-interarrival-gap feature under noncompressing all-gap delay. Includes grouped experiments, feature ablations, constructive witnesses, independent audits and exhaustive checks."
+keywords:
+  - intrusion detection
+  - adversarial robustness
+  - timing evasion
+  - formal verification
+  - tree ensembles

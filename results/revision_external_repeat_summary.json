@@ -1,0 +1,2370 @@
+[
+  {
+    "dataset": "CICDOH20",
+    "tau_us": 100000,
+    "beta_ms": 10,
+    "adapter": "idle_monitor",
+    "test_transcripts": 864,
+    "malicious": 506,
+    "benign": 358,
+    "malicious_groups": 14,
+    "base_tpr": 1.0,
+    "base_fpr": 0.0223463687150838,
+    "smoothed_empirical_tpr": 1.0,
+    "smoothed_empirical_fpr": 0.0,
+    "median_sampling_ms": 29.19562501483597,
+    "median_paired_inference_ms": 1.3311874936334789,
+    "budgets": {
+      "0": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "10000": {
+        "certified_positive": 505,
+        "certified_detection": 0.9980237154150198,
+        "conditional_group_bootstrap95": [
+          0.9945254224577542,
+          1.0
+        ]
+      },
+      "50000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "100000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "200000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "500000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "1000000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "dataset": "CICDOH20",
+    "tau_us": 100000,
+    "beta_ms": 10,
+    "adapter": "one_record",
+    "test_transcripts": 864,
+    "malicious": 506,
+    "benign": 358,
+    "malicious_groups": 14,
+    "base_tpr": 1.0,
+    "base_fpr": 0.0,
+    "smoothed_empirical_tpr": 1.0,
+    "smoothed_empirical_fpr": 0.0,
+    "median_sampling_ms": 29.19562501483597,
+    "median_paired_inference_ms": 1.3311874936334789,
+    "budgets": {
+      "0": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "10000": {
+        "certified_positive": 505,
+        "certified_detection": 0.9980237154150198,
+        "conditional_group_bootstrap95": [
+          0.9945254224577542,
+          1.0
+        ]
+      },
+      "50000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "100000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "200000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "500000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "1000000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "dataset": "CICDOH20",
+    "tau_us": 100000,
+    "beta_ms": 40,
+    "adapter": "idle_monitor",
+    "test_transcripts": 864,
+    "malicious": 506,
+    "benign": 358,
+    "malicious_groups": 14,
+    "base_tpr": 1.0,
+    "base_fpr": 0.0223463687150838,
+    "smoothed_empirical_tpr": 1.0,
+    "smoothed_empirical_fpr": 0.0,
+    "median_sampling_ms": 28.90456249588169,
+    "median_paired_inference_ms": 1.561229000799358,
+    "budgets": {
+      "0": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "10000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "50000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "100000": {
+        "certified_positive": 497,
+        "certified_detection": 0.9822134387351779,
+        "conditional_group_bootstrap95": [
+          0.9533674979984591,
+          0.9962060016162854
+        ]
+      },
+      "200000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "500000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "1000000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "dataset": "CICDOH20",
+    "tau_us": 100000,
+    "beta_ms": 40,
+    "adapter": "one_record",
+    "test_transcripts": 864,
+    "malicious": 506,
+    "benign": 358,
+    "malicious_groups": 14,
+    "base_tpr": 1.0,
+    "base_fpr": 0.0,
+    "smoothed_empirical_tpr": 1.0,
+    "smoothed_empirical_fpr": 0.0,
+    "median_sampling_ms": 28.90456249588169,
+    "median_paired_inference_ms": 1.561229000799358,
+    "budgets": {
+      "0": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "10000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "50000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "100000": {
+        "certified_positive": 496,
+        "certified_detection": 0.9802371541501976,
+        "conditional_group_bootstrap95": [
+          0.9487154150197628,
+          0.996089915581441
+        ]
+      },
+      "200000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "500000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "1000000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "dataset": "CICDOH20",
+    "tau_us": 100000,
+    "beta_ms": 100,
+    "adapter": "idle_monitor",
+    "test_transcripts": 864,
+    "malicious": 506,
+    "benign": 358,
+    "malicious_groups": 14,
+    "base_tpr": 1.0,
+    "base_fpr": 0.0223463687150838,
+    "smoothed_empirical_tpr": 1.0,
+    "smoothed_empirical_fpr": 0.002793296089385475,
+    "median_sampling_ms": 28.857854020316154,
+    "median_paired_inference_ms": 2.5774164823815227,
+    "budgets": {
+      "0": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "10000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "50000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "100000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "200000": {
+        "certified_positive": 474,
+        "certified_detection": 0.9367588932806324,
+        "conditional_group_bootstrap95": [
+          0.8467122179827471,
+          0.9949509655624464
+        ]
+      },
+      "500000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "1000000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "dataset": "CICDOH20",
+    "tau_us": 100000,
+    "beta_ms": 100,
+    "adapter": "one_record",
+    "test_transcripts": 864,
+    "malicious": 506,
+    "benign": 358,
+    "malicious_groups": 14,
+    "base_tpr": 1.0,
+    "base_fpr": 0.0,
+    "smoothed_empirical_tpr": 1.0,
+    "smoothed_empirical_fpr": 0.0,
+    "median_sampling_ms": 28.857854020316154,
+    "median_paired_inference_ms": 2.5774164823815227,
+    "budgets": {
+      "0": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "10000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "50000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "100000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "200000": {
+        "certified_positive": 502,
+        "certified_detection": 0.9920948616600791,
+        "conditional_group_bootstrap95": [
+          0.9797288722732885,
+          1.0
+        ]
+      },
+      "500000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "1000000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "dataset": "CICDOH20",
+    "tau_us": 100000,
+    "beta_ms": 250,
+    "adapter": "idle_monitor",
+    "test_transcripts": 864,
+    "malicious": 506,
+    "benign": 358,
+    "malicious_groups": 14,
+    "base_tpr": 1.0,
+    "base_fpr": 0.0223463687150838,
+    "smoothed_empirical_tpr": 1.0,
+    "smoothed_empirical_fpr": 0.002793296089385475,
+    "median_sampling_ms": 28.83195801405236,
+    "median_paired_inference_ms": 4.168646002653986,
+    "budgets": {
+      "0": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "10000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "50000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "100000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "200000": {
+        "certified_positive": 497,
+        "certified_detection": 0.9822134387351779,
+        "conditional_group_bootstrap95": [
+          0.950728802119788,
+          1.0
+        ]
+      },
+      "500000": {
+        "certified_positive": 407,
+        "certified_detection": 0.8043478260869565,
+        "conditional_group_bootstrap95": [
+          0.5419690188802349,
+          0.9677449844502714
+        ]
+      },
+      "1000000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "dataset": "CICDOH20",
+    "tau_us": 100000,
+    "beta_ms": 250,
+    "adapter": "one_record",
+    "test_transcripts": 864,
+    "malicious": 506,
+    "benign": 358,
+    "malicious_groups": 14,
+    "base_tpr": 1.0,
+    "base_fpr": 0.0,
+    "smoothed_empirical_tpr": 1.0,
+    "smoothed_empirical_fpr": 0.0,
+    "median_sampling_ms": 28.83195801405236,
+    "median_paired_inference_ms": 4.168646002653986,
+    "budgets": {
+      "0": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "10000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "50000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "100000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "200000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "500000": {
+        "certified_positive": 501,
+        "certified_detection": 0.9901185770750988,
+        "conditional_group_bootstrap95": [
+          0.9757060333761233,
+          0.9980843827608185
+        ]
+      },
+      "1000000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "dataset": "CICDOH20",
+    "tau_us": 5000000,
+    "beta_ms": 10,
+    "adapter": "idle_monitor",
+    "test_transcripts": 864,
+    "malicious": 506,
+    "benign": 358,
+    "malicious_groups": 14,
+    "base_tpr": 1.0,
+    "base_fpr": 0.008379888268156424,
+    "smoothed_empirical_tpr": 1.0,
+    "smoothed_empirical_fpr": 0.008379888268156424,
+    "median_sampling_ms": 29.19562501483597,
+    "median_paired_inference_ms": 0.5800834915135056,
+    "budgets": {
+      "0": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "10000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "50000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "100000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "200000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "500000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "1000000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "dataset": "CICDOH20",
+    "tau_us": 5000000,
+    "beta_ms": 10,
+    "adapter": "one_record",
+    "test_transcripts": 864,
+    "malicious": 506,
+    "benign": 358,
+    "malicious_groups": 14,
+    "base_tpr": 1.0,
+    "base_fpr": 0.008379888268156424,
+    "smoothed_empirical_tpr": 1.0,
+    "smoothed_empirical_fpr": 0.008379888268156424,
+    "median_sampling_ms": 29.19562501483597,
+    "median_paired_inference_ms": 0.5800834915135056,
+    "budgets": {
+      "0": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "10000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "50000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "100000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "200000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "500000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "1000000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "dataset": "CICDOH20",
+    "tau_us": 5000000,
+    "beta_ms": 40,
+    "adapter": "idle_monitor",
+    "test_transcripts": 864,
+    "malicious": 506,
+    "benign": 358,
+    "malicious_groups": 14,
+    "base_tpr": 1.0,
+    "base_fpr": 0.008379888268156424,
+    "smoothed_empirical_tpr": 1.0,
+    "smoothed_empirical_fpr": 0.0335195530726257,
+    "median_sampling_ms": 28.90456249588169,
+    "median_paired_inference_ms": 0.5591255030594766,
+    "budgets": {
+      "0": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "10000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "50000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "100000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "200000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "500000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "1000000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "dataset": "CICDOH20",
+    "tau_us": 5000000,
+    "beta_ms": 40,
+    "adapter": "one_record",
+    "test_transcripts": 864,
+    "malicious": 506,
+    "benign": 358,
+    "malicious_groups": 14,
+    "base_tpr": 1.0,
+    "base_fpr": 0.008379888268156424,
+    "smoothed_empirical_tpr": 1.0,
+    "smoothed_empirical_fpr": 0.0335195530726257,
+    "median_sampling_ms": 28.90456249588169,
+    "median_paired_inference_ms": 0.5591255030594766,
+    "budgets": {
+      "0": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "10000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "50000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "100000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "200000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "500000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "1000000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "dataset": "CICDOH20",
+    "tau_us": 5000000,
+    "beta_ms": 100,
+    "adapter": "idle_monitor",
+    "test_transcripts": 864,
+    "malicious": 506,
+    "benign": 358,
+    "malicious_groups": 14,
+    "base_tpr": 1.0,
+    "base_fpr": 0.008379888268156424,
+    "smoothed_empirical_tpr": 1.0,
+    "smoothed_empirical_fpr": 0.03910614525139665,
+    "median_sampling_ms": 28.857854020316154,
+    "median_paired_inference_ms": 0.5450625030789524,
+    "budgets": {
+      "0": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "10000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "50000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "100000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "200000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "500000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "1000000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "dataset": "CICDOH20",
+    "tau_us": 5000000,
+    "beta_ms": 100,
+    "adapter": "one_record",
+    "test_transcripts": 864,
+    "malicious": 506,
+    "benign": 358,
+    "malicious_groups": 14,
+    "base_tpr": 1.0,
+    "base_fpr": 0.008379888268156424,
+    "smoothed_empirical_tpr": 1.0,
+    "smoothed_empirical_fpr": 0.03910614525139665,
+    "median_sampling_ms": 28.857854020316154,
+    "median_paired_inference_ms": 0.5450625030789524,
+    "budgets": {
+      "0": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "10000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "50000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "100000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "200000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "500000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "1000000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "dataset": "CICDOH20",
+    "tau_us": 5000000,
+    "beta_ms": 250,
+    "adapter": "idle_monitor",
+    "test_transcripts": 864,
+    "malicious": 506,
+    "benign": 358,
+    "malicious_groups": 14,
+    "base_tpr": 1.0,
+    "base_fpr": 0.008379888268156424,
+    "smoothed_empirical_tpr": 1.0,
+    "smoothed_empirical_fpr": 0.04189944134078212,
+    "median_sampling_ms": 28.83195801405236,
+    "median_paired_inference_ms": 0.5470415053423494,
+    "budgets": {
+      "0": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "10000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "50000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "100000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "200000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "500000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "1000000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "dataset": "CICDOH20",
+    "tau_us": 5000000,
+    "beta_ms": 250,
+    "adapter": "one_record",
+    "test_transcripts": 864,
+    "malicious": 506,
+    "benign": 358,
+    "malicious_groups": 14,
+    "base_tpr": 1.0,
+    "base_fpr": 0.008379888268156424,
+    "smoothed_empirical_tpr": 1.0,
+    "smoothed_empirical_fpr": 0.04189944134078212,
+    "median_sampling_ms": 28.83195801405236,
+    "median_paired_inference_ms": 0.5470415053423494,
+    "budgets": {
+      "0": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "10000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "50000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "100000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "200000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "500000": {
+        "certified_positive": 506,
+        "certified_detection": 1.0,
+        "conditional_group_bootstrap95": [
+          1.0,
+          1.0
+        ]
+      },
+      "1000000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "dataset": "TIISSRC23",
+    "tau_us": 100000,
+    "beta_ms": 10,
+    "adapter": "idle_monitor",
+    "test_transcripts": 819,
+    "malicious": 361,
+    "benign": 458,
+    "malicious_groups": 185,
+    "base_tpr": 0.925207756232687,
+    "base_fpr": 0.002183406113537118,
+    "smoothed_empirical_tpr": 0.0,
+    "smoothed_empirical_fpr": 0.0,
+    "median_sampling_ms": 29.733625007793307,
+    "median_paired_inference_ms": 1.36749999364838,
+    "budgets": {
+      "0": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "10000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "50000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "100000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "200000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "500000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "1000000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "dataset": "TIISSRC23",
+    "tau_us": 100000,
+    "beta_ms": 10,
+    "adapter": "one_record",
+    "test_transcripts": 819,
+    "malicious": 361,
+    "benign": 458,
+    "malicious_groups": 185,
+    "base_tpr": 0.925207756232687,
+    "base_fpr": 0.10698689956331878,
+    "smoothed_empirical_tpr": 0.0,
+    "smoothed_empirical_fpr": 0.0,
+    "median_sampling_ms": 29.733625007793307,
+    "median_paired_inference_ms": 1.36749999364838,
+    "budgets": {
+      "0": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "10000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "50000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "100000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "200000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "500000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "1000000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "dataset": "TIISSRC23",
+    "tau_us": 100000,
+    "beta_ms": 40,
+    "adapter": "idle_monitor",
+    "test_transcripts": 819,
+    "malicious": 361,
+    "benign": 458,
+    "malicious_groups": 185,
+    "base_tpr": 0.925207756232687,
+    "base_fpr": 0.002183406113537118,
+    "smoothed_empirical_tpr": 0.0,
+    "smoothed_empirical_fpr": 0.0,
+    "median_sampling_ms": 29.727292014285922,
+    "median_paired_inference_ms": 1.8547920044511557,
+    "budgets": {
+      "0": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "10000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "50000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "100000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "200000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "500000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "1000000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "dataset": "TIISSRC23",
+    "tau_us": 100000,
+    "beta_ms": 40,
+    "adapter": "one_record",
+    "test_transcripts": 819,
+    "malicious": 361,
+    "benign": 458,
+    "malicious_groups": 185,
+    "base_tpr": 0.925207756232687,
+    "base_fpr": 0.10698689956331878,
+    "smoothed_empirical_tpr": 0.0,
+    "smoothed_empirical_fpr": 0.0,
+    "median_sampling_ms": 29.727292014285922,
+    "median_paired_inference_ms": 1.8547920044511557,
+    "budgets": {
+      "0": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "10000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "50000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "100000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "200000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "500000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "1000000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "dataset": "TIISSRC23",
+    "tau_us": 100000,
+    "beta_ms": 100,
+    "adapter": "idle_monitor",
+    "test_transcripts": 819,
+    "malicious": 361,
+    "benign": 458,
+    "malicious_groups": 185,
+    "base_tpr": 0.925207756232687,
+    "base_fpr": 0.002183406113537118,
+    "smoothed_empirical_tpr": 0.14681440443213298,
+    "smoothed_empirical_fpr": 0.0,
+    "median_sampling_ms": 29.669083014596254,
+    "median_paired_inference_ms": 3.9642080082558095,
+    "budgets": {
+      "0": {
+        "certified_positive": 49,
+        "certified_detection": 0.13573407202216067,
+        "conditional_group_bootstrap95": [
+          0.023325657894736843,
+          0.25728226310111846
+        ]
+      },
+      "10000": {
+        "certified_positive": 15,
+        "certified_detection": 0.04155124653739612,
+        "conditional_group_bootstrap95": [
+          0.0062300458582457766,
+          0.08163265306122448
+        ]
+      },
+      "50000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "100000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "200000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "500000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "1000000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "dataset": "TIISSRC23",
+    "tau_us": 100000,
+    "beta_ms": 100,
+    "adapter": "one_record",
+    "test_transcripts": 819,
+    "malicious": 361,
+    "benign": 458,
+    "malicious_groups": 185,
+    "base_tpr": 0.925207756232687,
+    "base_fpr": 0.10698689956331878,
+    "smoothed_empirical_tpr": 0.0,
+    "smoothed_empirical_fpr": 0.0,
+    "median_sampling_ms": 29.669083014596254,
+    "median_paired_inference_ms": 3.9642080082558095,
+    "budgets": {
+      "0": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "10000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "50000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "100000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "200000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "500000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "1000000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "dataset": "TIISSRC23",
+    "tau_us": 100000,
+    "beta_ms": 250,
+    "adapter": "idle_monitor",
+    "test_transcripts": 819,
+    "malicious": 361,
+    "benign": 458,
+    "malicious_groups": 185,
+    "base_tpr": 0.925207756232687,
+    "base_fpr": 0.002183406113537118,
+    "smoothed_empirical_tpr": 0.16066481994459833,
+    "smoothed_empirical_fpr": 0.3078602620087336,
+    "median_sampling_ms": 29.635499988216907,
+    "median_paired_inference_ms": 6.27062504645437,
+    "budgets": {
+      "0": {
+        "certified_positive": 58,
+        "certified_detection": 0.16066481994459833,
+        "conditional_group_bootstrap95": [
+          0.03466730162900683,
+          0.2894984829034892
+        ]
+      },
+      "10000": {
+        "certified_positive": 58,
+        "certified_detection": 0.16066481994459833,
+        "conditional_group_bootstrap95": [
+          0.03466730162900683,
+          0.2894984829034892
+        ]
+      },
+      "50000": {
+        "certified_positive": 56,
+        "certified_detection": 0.15512465373961218,
+        "conditional_group_bootstrap95": [
+          0.03235294117647059,
+          0.2806182153712548
+        ]
+      },
+      "100000": {
+        "certified_positive": 55,
+        "certified_detection": 0.1523545706371191,
+        "conditional_group_bootstrap95": [
+          0.03075757575757576,
+          0.277648974621644
+        ]
+      },
+      "200000": {
+        "certified_positive": 55,
+        "certified_detection": 0.1523545706371191,
+        "conditional_group_bootstrap95": [
+          0.03075757575757576,
+          0.277648974621644
+        ]
+      },
+      "500000": {
+        "certified_positive": 1,
+        "certified_detection": 0.002770083102493075,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.009376474056603766
+        ]
+      },
+      "1000000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "dataset": "TIISSRC23",
+    "tau_us": 100000,
+    "beta_ms": 250,
+    "adapter": "one_record",
+    "test_transcripts": 819,
+    "malicious": 361,
+    "benign": 458,
+    "malicious_groups": 185,
+    "base_tpr": 0.925207756232687,
+    "base_fpr": 0.10698689956331878,
+    "smoothed_empirical_tpr": 0.0,
+    "smoothed_empirical_fpr": 0.0,
+    "median_sampling_ms": 29.635499988216907,
+    "median_paired_inference_ms": 6.27062504645437,
+    "budgets": {
+      "0": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "10000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "50000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "100000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "200000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "500000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "1000000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "dataset": "TIISSRC23",
+    "tau_us": 5000000,
+    "beta_ms": 10,
+    "adapter": "idle_monitor",
+    "test_transcripts": 819,
+    "malicious": 361,
+    "benign": 458,
+    "malicious_groups": 185,
+    "base_tpr": 0.853185595567867,
+    "base_fpr": 0.017467248908296942,
+    "smoothed_empirical_tpr": 0.5484764542936288,
+    "smoothed_empirical_fpr": 0.0,
+    "median_sampling_ms": 29.733625007793307,
+    "median_paired_inference_ms": 1.0706670000217855,
+    "budgets": {
+      "0": {
+        "certified_positive": 198,
+        "certified_detection": 0.5484764542936288,
+        "conditional_group_bootstrap95": [
+          0.4288978992894656,
+          0.6803689705733642
+        ]
+      },
+      "10000": {
+        "certified_positive": 198,
+        "certified_detection": 0.5484764542936288,
+        "conditional_group_bootstrap95": [
+          0.4288978992894656,
+          0.6803689705733642
+        ]
+      },
+      "50000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "100000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "200000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "500000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "1000000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "dataset": "TIISSRC23",
+    "tau_us": 5000000,
+    "beta_ms": 10,
+    "adapter": "one_record",
+    "test_transcripts": 819,
+    "malicious": 361,
+    "benign": 458,
+    "malicious_groups": 185,
+    "base_tpr": 0.853185595567867,
+    "base_fpr": 0.017467248908296942,
+    "smoothed_empirical_tpr": 0.5484764542936288,
+    "smoothed_empirical_fpr": 0.0,
+    "median_sampling_ms": 29.733625007793307,
+    "median_paired_inference_ms": 1.0706670000217855,
+    "budgets": {
+      "0": {
+        "certified_positive": 198,
+        "certified_detection": 0.5484764542936288,
+        "conditional_group_bootstrap95": [
+          0.4288978992894656,
+          0.6803689705733642
+        ]
+      },
+      "10000": {
+        "certified_positive": 198,
+        "certified_detection": 0.5484764542936288,
+        "conditional_group_bootstrap95": [
+          0.4288978992894656,
+          0.6803689705733642
+        ]
+      },
+      "50000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "100000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "200000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "500000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "1000000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "dataset": "TIISSRC23",
+    "tau_us": 5000000,
+    "beta_ms": 40,
+    "adapter": "idle_monitor",
+    "test_transcripts": 819,
+    "malicious": 361,
+    "benign": 458,
+    "malicious_groups": 185,
+    "base_tpr": 0.853185595567867,
+    "base_fpr": 0.017467248908296942,
+    "smoothed_empirical_tpr": 0.5484764542936288,
+    "smoothed_empirical_fpr": 0.0,
+    "median_sampling_ms": 29.727292014285922,
+    "median_paired_inference_ms": 1.0675830417312682,
+    "budgets": {
+      "0": {
+        "certified_positive": 198,
+        "certified_detection": 0.5484764542936288,
+        "conditional_group_bootstrap95": [
+          0.4288978992894656,
+          0.6803689705733642
+        ]
+      },
+      "10000": {
+        "certified_positive": 198,
+        "certified_detection": 0.5484764542936288,
+        "conditional_group_bootstrap95": [
+          0.4288978992894656,
+          0.6803689705733642
+        ]
+      },
+      "50000": {
+        "certified_positive": 198,
+        "certified_detection": 0.5484764542936288,
+        "conditional_group_bootstrap95": [
+          0.4288978992894656,
+          0.6803689705733642
+        ]
+      },
+      "100000": {
+        "certified_positive": 198,
+        "certified_detection": 0.5484764542936288,
+        "conditional_group_bootstrap95": [
+          0.4288978992894656,
+          0.6803689705733642
+        ]
+      },
+      "200000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "500000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "1000000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "dataset": "TIISSRC23",
+    "tau_us": 5000000,
+    "beta_ms": 40,
+    "adapter": "one_record",
+    "test_transcripts": 819,
+    "malicious": 361,
+    "benign": 458,
+    "malicious_groups": 185,
+    "base_tpr": 0.853185595567867,
+    "base_fpr": 0.017467248908296942,
+    "smoothed_empirical_tpr": 0.5484764542936288,
+    "smoothed_empirical_fpr": 0.0,
+    "median_sampling_ms": 29.727292014285922,
+    "median_paired_inference_ms": 1.0675830417312682,
+    "budgets": {
+      "0": {
+        "certified_positive": 198,
+        "certified_detection": 0.5484764542936288,
+        "conditional_group_bootstrap95": [
+          0.4288978992894656,
+          0.6803689705733642
+        ]
+      },
+      "10000": {
+        "certified_positive": 198,
+        "certified_detection": 0.5484764542936288,
+        "conditional_group_bootstrap95": [
+          0.4288978992894656,
+          0.6803689705733642
+        ]
+      },
+      "50000": {
+        "certified_positive": 198,
+        "certified_detection": 0.5484764542936288,
+        "conditional_group_bootstrap95": [
+          0.4288978992894656,
+          0.6803689705733642
+        ]
+      },
+      "100000": {
+        "certified_positive": 198,
+        "certified_detection": 0.5484764542936288,
+        "conditional_group_bootstrap95": [
+          0.4288978992894656,
+          0.6803689705733642
+        ]
+      },
+      "200000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "500000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "1000000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "dataset": "TIISSRC23",
+    "tau_us": 5000000,
+    "beta_ms": 100,
+    "adapter": "idle_monitor",
+    "test_transcripts": 819,
+    "malicious": 361,
+    "benign": 458,
+    "malicious_groups": 185,
+    "base_tpr": 0.853185595567867,
+    "base_fpr": 0.017467248908296942,
+    "smoothed_empirical_tpr": 0.5484764542936288,
+    "smoothed_empirical_fpr": 0.0,
+    "median_sampling_ms": 29.669083014596254,
+    "median_paired_inference_ms": 1.0614159982651472,
+    "budgets": {
+      "0": {
+        "certified_positive": 198,
+        "certified_detection": 0.5484764542936288,
+        "conditional_group_bootstrap95": [
+          0.4288978992894656,
+          0.6803689705733642
+        ]
+      },
+      "10000": {
+        "certified_positive": 198,
+        "certified_detection": 0.5484764542936288,
+        "conditional_group_bootstrap95": [
+          0.4288978992894656,
+          0.6803689705733642
+        ]
+      },
+      "50000": {
+        "certified_positive": 198,
+        "certified_detection": 0.5484764542936288,
+        "conditional_group_bootstrap95": [
+          0.4288978992894656,
+          0.6803689705733642
+        ]
+      },
+      "100000": {
+        "certified_positive": 198,
+        "certified_detection": 0.5484764542936288,
+        "conditional_group_bootstrap95": [
+          0.4288978992894656,
+          0.6803689705733642
+        ]
+      },
+      "200000": {
+        "certified_positive": 198,
+        "certified_detection": 0.5484764542936288,
+        "conditional_group_bootstrap95": [
+          0.4288978992894656,
+          0.6803689705733642
+        ]
+      },
+      "500000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "1000000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "dataset": "TIISSRC23",
+    "tau_us": 5000000,
+    "beta_ms": 100,
+    "adapter": "one_record",
+    "test_transcripts": 819,
+    "malicious": 361,
+    "benign": 458,
+    "malicious_groups": 185,
+    "base_tpr": 0.853185595567867,
+    "base_fpr": 0.017467248908296942,
+    "smoothed_empirical_tpr": 0.5484764542936288,
+    "smoothed_empirical_fpr": 0.0,
+    "median_sampling_ms": 29.669083014596254,
+    "median_paired_inference_ms": 1.0614159982651472,
+    "budgets": {
+      "0": {
+        "certified_positive": 198,
+        "certified_detection": 0.5484764542936288,
+        "conditional_group_bootstrap95": [
+          0.4288978992894656,
+          0.6803689705733642
+        ]
+      },
+      "10000": {
+        "certified_positive": 198,
+        "certified_detection": 0.5484764542936288,
+        "conditional_group_bootstrap95": [
+          0.4288978992894656,
+          0.6803689705733642
+        ]
+      },
+      "50000": {
+        "certified_positive": 198,
+        "certified_detection": 0.5484764542936288,
+        "conditional_group_bootstrap95": [
+          0.4288978992894656,
+          0.6803689705733642
+        ]
+      },
+      "100000": {
+        "certified_positive": 198,
+        "certified_detection": 0.5484764542936288,
+        "conditional_group_bootstrap95": [
+          0.4288978992894656,
+          0.6803689705733642
+        ]
+      },
+      "200000": {
+        "certified_positive": 198,
+        "certified_detection": 0.5484764542936288,
+        "conditional_group_bootstrap95": [
+          0.4288978992894656,
+          0.6803689705733642
+        ]
+      },
+      "500000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      },
+      "1000000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "dataset": "TIISSRC23",
+    "tau_us": 5000000,
+    "beta_ms": 250,
+    "adapter": "idle_monitor",
+    "test_transcripts": 819,
+    "malicious": 361,
+    "benign": 458,
+    "malicious_groups": 185,
+    "base_tpr": 0.853185595567867,
+    "base_fpr": 0.017467248908296942,
+    "smoothed_empirical_tpr": 0.5484764542936288,
+    "smoothed_empirical_fpr": 0.0,
+    "median_sampling_ms": 29.635499988216907,
+    "median_paired_inference_ms": 1.0546249686740339,
+    "budgets": {
+      "0": {
+        "certified_positive": 198,
+        "certified_detection": 0.5484764542936288,
+        "conditional_group_bootstrap95": [
+          0.4288978992894656,
+          0.6803689705733642
+        ]
+      },
+      "10000": {
+        "certified_positive": 198,
+        "certified_detection": 0.5484764542936288,
+        "conditional_group_bootstrap95": [
+          0.4288978992894656,
+          0.6803689705733642
+        ]
+      },
+      "50000": {
+        "certified_positive": 198,
+        "certified_detection": 0.5484764542936288,
+        "conditional_group_bootstrap95": [
+          0.4288978992894656,
+          0.6803689705733642
+        ]
+      },
+      "100000": {
+        "certified_positive": 198,
+        "certified_detection": 0.5484764542936288,
+        "conditional_group_bootstrap95": [
+          0.4288978992894656,
+          0.6803689705733642
+        ]
+      },
+      "200000": {
+        "certified_positive": 198,
+        "certified_detection": 0.5484764542936288,
+        "conditional_group_bootstrap95": [
+          0.4288978992894656,
+          0.6803689705733642
+        ]
+      },
+      "500000": {
+        "certified_positive": 198,
+        "certified_detection": 0.5484764542936288,
+        "conditional_group_bootstrap95": [
+          0.4288978992894656,
+          0.6803689705733642
+        ]
+      },
+      "1000000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  {
+    "dataset": "TIISSRC23",
+    "tau_us": 5000000,
+    "beta_ms": 250,
+    "adapter": "one_record",
+    "test_transcripts": 819,
+    "malicious": 361,
+    "benign": 458,
+    "malicious_groups": 185,
+    "base_tpr": 0.853185595567867,
+    "base_fpr": 0.017467248908296942,
+    "smoothed_empirical_tpr": 0.5484764542936288,
+    "smoothed_empirical_fpr": 0.0,
+    "median_sampling_ms": 29.635499988216907,
+    "median_paired_inference_ms": 1.0546249686740339,
+    "budgets": {
+      "0": {
+        "certified_positive": 198,
+        "certified_detection": 0.5484764542936288,
+        "conditional_group_bootstrap95": [
+          0.4288978992894656,
+          0.6803689705733642
+        ]
+      },
+      "10000": {
+        "certified_positive": 198,
+        "certified_detection": 0.5484764542936288,
+        "conditional_group_bootstrap95": [
+          0.4288978992894656,
+          0.6803689705733642
+        ]
+      },
+      "50000": {
+        "certified_positive": 198,
+        "certified_detection": 0.5484764542936288,
+        "conditional_group_bootstrap95": [
+          0.4288978992894656,
+          0.6803689705733642
+        ]
+      },
+      "100000": {
+        "certified_positive": 198,
+        "certified_detection": 0.5484764542936288,
+        "conditional_group_bootstrap95": [
+          0.4288978992894656,
+          0.6803689705733642
+        ]
+      },
+      "200000": {
+        "certified_positive": 198,
+        "certified_detection": 0.5484764542936288,
+        "conditional_group_bootstrap95": [
+          0.4288978992894656,
+          0.6803689705733642
+        ]
+      },
+      "500000": {
+        "certified_positive": 198,
+        "certified_detection": 0.5484764542936288,
+        "conditional_group_bootstrap95": [
+          0.4288978992894656,
+          0.6803689705733642
+        ]
+      },
+      "1000000": {
+        "certified_positive": 0,
+        "certified_detection": 0.0,
+        "conditional_group_bootstrap95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  }
+]

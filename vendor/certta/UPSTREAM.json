@@ -1,0 +1,10 @@
+{
+  "repository": "https://github.com/InspiringGroup-NeoLab/CertTA",
+  "commit": "db2e11be64fba04e4dad24a1eda8256d999f6ee5",
+  "files": {
+    "certification/smoothing.py": "5112e228c76b55477e06d4279002322ce74defafecd9b0c763f55baf76332ad3",
+    "certification/radius.py": "15b5b10165042bcc70c3268dd54ced52c270a567b76ec0f4ffe1ae73e0cab70d",
+    "evaluation/utilities.py": "eaf9079dbe1ab4b955bb317690809552ac1cb1f178809bc75da51c72347d71eb",
+    "LICENSE": "e326fd3c9756432eaf8670d5e89b7464492af00e925edea299242ce72f7f41e5"
+  }
+}

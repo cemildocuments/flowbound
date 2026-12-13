@@ -1,0 +1,43 @@
+Observed unit-test result summaries from the 2026-12-13 audit.
+Each listed command completed with exit code 0.
+
+Command: python3 tests/test_exact.py
+{
+  "cases": 1600,
+  "exhaustive_schedules": 287839,
+  "finite_witnesses": 800,
+  "discrepancies": 0,
+  "budget_ticks": 8,
+  "seed": 31991,
+  "seconds": 7.94959774997551
+}
+
+Command: python3 tests/test_intervals.py
+{
+  "cases": 1000,
+  "duration_points": 55145,
+  "discrepancies": 0,
+  "seed": 64201,
+  "seconds": 0.7483930829912424
+}
+
+Command: python3 tests/test_extensions.py
+{
+  "cases": 640,
+  "budget_ticks": 6,
+  "nominal_schedules": 5207,
+  "jitter_schedules": 4404,
+  "discrepancies": 0,
+  "seconds": 1.3978844999801368
+}
+
+Command: python3 tests/test_milp.py
+{
+  "cases": 120,
+  "exhaustive_schedules": 22967,
+  "finite_optima": 69,
+  "discrepancies": 0,
+  "budget_ticks": 8,
+  "seed": 18473,
+  "seconds": 0.6343530839658342
+}

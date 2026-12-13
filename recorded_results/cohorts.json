@@ -1,0 +1,56 @@
+{
+  "CICDOH20": {
+    "source_records": 6000,
+    "invalid_or_singleton": 0,
+    "duplicates": 0,
+    "unique_records": 6000,
+    "group_unit": "capture",
+    "counts": {
+      "train": {
+        "records": 3918,
+        "benign": 1957,
+        "malicious": 1961,
+        "groups": 46
+      },
+      "valid": {
+        "records": 1218,
+        "benign": 685,
+        "malicious": 533,
+        "groups": 12
+      },
+      "test": {
+        "records": 864,
+        "benign": 358,
+        "malicious": 506,
+        "groups": 15
+      }
+    }
+  },
+  "TIISSRC23": {
+    "source_records": 4800,
+    "invalid_or_singleton": 0,
+    "duplicates": 0,
+    "unique_records": 4800,
+    "group_unit": "connection",
+    "counts": {
+      "train": {
+        "records": 3235,
+        "benign": 1552,
+        "malicious": 1683,
+        "groups": 648
+      },
+      "valid": {
+        "records": 746,
+        "benign": 390,
+        "malicious": 356,
+        "groups": 149
+      },
+      "test": {
+        "records": 819,
+        "benign": 458,
+        "malicious": 361,
+        "groups": 199
+      }
+    }
+  }
+}

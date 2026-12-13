@@ -1,0 +1,61 @@
+{
+  "configurations": 48,
+  "unique_transcripts": 24,
+  "total_wall_seconds": 85.5360790839768,
+  "optimal": 45,
+  "timeouts": 3,
+  "disagreements": 0,
+  "invalid_incumbents": 0,
+  "by_timeout": {
+    "100000": {
+      "count": 24,
+      "solved": 21,
+      "infeasible": 0,
+      "timeouts": 3,
+      "solver_median_seconds": 0.0,
+      "build_median_seconds": 0.0,
+      "total_median_seconds": 0.00024360447423532605,
+      "exact_median_seconds": 0.0064781460096128285,
+      "max_variables": 230068,
+      "max_packets": 100,
+      "min_packets": 30,
+      "initially_detected": {
+        "count": 10,
+        "solved": 7,
+        "timeouts": 3,
+        "infeasible": 0,
+        "total_median_seconds": 10.292155145463767,
+        "total_max_seconds": 37.12636224995367,
+        "solver_median_seconds": 9.630016270966735,
+        "build_median_seconds": 0.07068079200689681,
+        "exact_median_seconds": 0.0023307710071094334,
+        "exact_max_seconds": 0.04393545800121501
+      }
+    },
+    "5000000": {
+      "count": 24,
+      "solved": 24,
+      "infeasible": 7,
+      "timeouts": 0,
+      "solver_median_seconds": 0.0,
+      "build_median_seconds": 0.0,
+      "total_median_seconds": 0.00010977048077620566,
+      "exact_median_seconds": 0.005419479479314759,
+      "max_variables": 10776,
+      "max_packets": 100,
+      "min_packets": 30,
+      "initially_detected": {
+        "count": 9,
+        "solved": 9,
+        "timeouts": 0,
+        "infeasible": 7,
+        "total_median_seconds": 0.019942791026551276,
+        "total_max_seconds": 2.58325241698185,
+        "solver_median_seconds": 0.00035275000846013427,
+        "build_median_seconds": 0.01967979094479233,
+        "exact_median_seconds": 0.000584541994612664,
+        "exact_max_seconds": 0.006250999984331429
+      }
+    }
+  }
+}

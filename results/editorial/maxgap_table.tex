@@ -1,0 +1,14 @@
+\begin{table*}[t]
+\caption{Matched 12- and 13-feature forests on the original grouped split. Means $\pm$ sample standard deviations across seeds 17, 29, and 43, in percent. The thirteenth feature is maximum internal interarrival gap. Every rate is for its own fitted integer predictor; this is a feature-class comparison, not a fixed-predictor robustness improvement.}
+\label{tab:maxgap}\centering\footnotesize
+\begin{tabular}{llrrrrr}\toprule
+Dataset & $\tau$ (s) & Features & TPR & FPR & CDR (100 ms) & CDR (500 ms)\\\midrule
+TII & 0.1 & 12 & $93.07\pm0.96$ & $0.44\pm0.38$ & $12.28\pm0.89$ & $7.48\pm6.24$\\
+TII & 0.1 & 13 & $92.80\pm0.48$ & $0.22\pm0.22$ & $13.20\pm1.67$ & $7.48\pm6.24$\\
+TII & 5 & 12 & $83.93\pm1.94$ & $1.75\pm0.00$ & $71.01\pm2.39$ & $54.48\pm0.64$\\
+TII & 5 & 13 & $95.01\pm0.73$ & $0.95\pm0.50$ & $63.34\pm2.36$ & $54.85\pm0.00$\\
+CIC-DoH & 0.1 & 12 & $100.00\pm0.00$ & $2.14\pm0.16$ & $100.00\pm0.00$ & $99.60\pm0.20$\\
+CIC-DoH & 0.1 & 13 & $100.00\pm0.00$ & $1.86\pm0.16$ & $99.93\pm0.11$ & $98.95\pm1.16$\\
+CIC-DoH & 5 & 12 & $100.00\pm0.00$ & $1.02\pm0.16$ & $100.00\pm0.00$ & $100.00\pm0.00$\\
+CIC-DoH & 5 & 13 & $100.00\pm0.00$ & $1.21\pm0.43$ & $100.00\pm0.00$ & $100.00\pm0.00$\\
+\bottomrule\end{tabular}\end{table*}

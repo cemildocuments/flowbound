@@ -1,0 +1,94 @@
+{
+  "key": "buffering_TIISSRC23_s3_5000000_17",
+  "dataset": "TIISSRC23",
+  "split": 3,
+  "seed": 17,
+  "tau": 5000000,
+  "records": 892,
+  "malicious": 446,
+  "benign": 446,
+  "clean_detected": 306,
+  "false_positives": 7,
+  "groups": 199,
+  "wall_seconds": 0.7409209999996165,
+  "median_ms": 3.31868749935893,
+  "p95_ms": 5.542854050372624,
+  "zero_cost_evasions_of_clean_detected": 0,
+  "strict_buffering_improvements": 0,
+  "strict_fixed_buffering_improvements": 0,
+  "finite_witnesses": 1420,
+  "detected_finite_witnesses_with_compressed_gaps": 0,
+  "detected_finite_witnesses_removing_original_cuts": 0,
+  "witnesses_at_100ms": {
+    "initially_detected_evading": 55,
+    "max_packet_holding_time_us": {
+      "min": 5089.0,
+      "q25": 28246.0,
+      "median": 52963.0,
+      "q75": 72509.5,
+      "max": 99658.0
+    },
+    "sum_packet_holding_time_us": {
+      "min": 5089.0,
+      "q25": 28246.0,
+      "median": 52963.0,
+      "q75": 72509.5,
+      "max": 99658.0
+    },
+    "max_holding_above_100ms": 0,
+    "zero_completion_cost": 0,
+    "zero_cost_max_packet_holding_time_us": null,
+    "removing_original_cuts": 0,
+    "compressed_gap_count": 0
+  },
+  "curves": {
+    "0": {
+      "gap_radius": 306,
+      "gap_fixed_radius": 306,
+      "buffered_radius": 306,
+      "buffered_fixed_radius": 306
+    },
+    "10000": {
+      "gap_radius": 305,
+      "gap_fixed_radius": 305,
+      "buffered_radius": 305,
+      "buffered_fixed_radius": 305
+    },
+    "50000": {
+      "gap_radius": 280,
+      "gap_fixed_radius": 280,
+      "buffered_radius": 280,
+      "buffered_fixed_radius": 280
+    },
+    "100000": {
+      "gap_radius": 251,
+      "gap_fixed_radius": 251,
+      "buffered_radius": 251,
+      "buffered_fixed_radius": 251
+    },
+    "200000": {
+      "gap_radius": 215,
+      "gap_fixed_radius": 215,
+      "buffered_radius": 215,
+      "buffered_fixed_radius": 215
+    },
+    "500000": {
+      "gap_radius": 182,
+      "gap_fixed_radius": 182,
+      "buffered_radius": 182,
+      "buffered_fixed_radius": 182
+    },
+    "1000000": {
+      "gap_radius": 182,
+      "gap_fixed_radius": 182,
+      "buffered_radius": 182,
+      "buffered_fixed_radius": 182
+    }
+  },
+  "model_path": "results/revision/models/TIISSRC23_s3_rf_17_refit_5000000.npz",
+  "model_sha256": "1728b11a8c9ea247936d3cbdf3e5e879fdb2264be36357d8f8271d532cff3256",
+  "baseline_path": "results/revision/TIISSRC23_s3_rf_17_refit_5000000.jsonl",
+  "baseline_sha256": "16861c14e57c70d5de1e14a33ec8a26114b3d1662e996d12500d92ca95be4c80",
+  "input_sha256": "e2db741d2c94fd63e4be515cefb1d00d46975c478c5a6b49b07ffdd50926d6ae",
+  "records_sha256": "6df78ba2051c60e9d05cfef664a7c8dc73d9fe1a69a7244d896929370afe4beb"
+}

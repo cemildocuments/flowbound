@@ -1,0 +1,14 @@
+{
+  "cases": 600,
+  "budget_ticks": 8,
+  "exhaustive_schedules": 59113,
+  "fixed_partition_cases": 600,
+  "finite_witnesses": 595,
+  "interval_cases": 600,
+  "interval_gap_vectors": 21605,
+  "embedded_12_feature_regressions": 100,
+  "trained_maximum_gap_nodes": 16,
+  "discrepancies": 0,
+  "seconds": 3.2741270420001456,
+  "seed": 440071
+}

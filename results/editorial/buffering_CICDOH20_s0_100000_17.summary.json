@@ -1,0 +1,100 @@
+{
+  "key": "buffering_CICDOH20_s0_100000_17",
+  "dataset": "CICDOH20",
+  "split": 0,
+  "seed": 17,
+  "tau": 100000,
+  "records": 864,
+  "malicious": 506,
+  "benign": 358,
+  "clean_detected": 506,
+  "false_positives": 8,
+  "groups": 15,
+  "wall_seconds": 0.7823597919996246,
+  "median_ms": 2.350145499804057,
+  "p95_ms": 13.45271615014098,
+  "zero_cost_evasions_of_clean_detected": 208,
+  "strict_buffering_improvements": 263,
+  "strict_fixed_buffering_improvements": 1,
+  "finite_witnesses": 972,
+  "detected_finite_witnesses_with_compressed_gaps": 263,
+  "detected_finite_witnesses_removing_original_cuts": 72,
+  "witnesses_at_100ms": {
+    "initially_detected_evading": 263,
+    "max_packet_holding_time_us": {
+      "min": 99960.0,
+      "q25": 108700.0,
+      "median": 1382239.0,
+      "q75": 3070551.5,
+      "max": 4070222.0
+    },
+    "sum_packet_holding_time_us": {
+      "min": 1701624.0,
+      "q25": 3573390.0,
+      "median": 45851255.0,
+      "q75": 151334693.0,
+      "max": 178111268.0
+    },
+    "max_holding_above_100ms": 208,
+    "zero_completion_cost": 208,
+    "zero_cost_max_packet_holding_time_us": {
+      "min": 100897.0,
+      "q25": 958509.75,
+      "median": 1866199.0,
+      "q75": 3099572.0,
+      "max": 4070222.0
+    },
+    "removing_original_cuts": 72,
+    "compressed_gap_count": 18237
+  },
+  "curves": {
+    "0": {
+      "gap_radius": 506,
+      "gap_fixed_radius": 506,
+      "buffered_radius": 298,
+      "buffered_fixed_radius": 505
+    },
+    "10000": {
+      "gap_radius": 506,
+      "gap_fixed_radius": 506,
+      "buffered_radius": 291,
+      "buffered_fixed_radius": 505
+    },
+    "50000": {
+      "gap_radius": 506,
+      "gap_fixed_radius": 506,
+      "buffered_radius": 254,
+      "buffered_fixed_radius": 505
+    },
+    "100000": {
+      "gap_radius": 506,
+      "gap_fixed_radius": 506,
+      "buffered_radius": 243,
+      "buffered_fixed_radius": 505
+    },
+    "200000": {
+      "gap_radius": 506,
+      "gap_fixed_radius": 506,
+      "buffered_radius": 243,
+      "buffered_fixed_radius": 505
+    },
+    "500000": {
+      "gap_radius": 503,
+      "gap_fixed_radius": 506,
+      "buffered_radius": 243,
+      "buffered_fixed_radius": 505
+    },
+    "1000000": {
+      "gap_radius": 498,
+      "gap_fixed_radius": 506,
+      "buffered_radius": 243,
+      "buffered_fixed_radius": 505
+    }
+  },
+  "model_path": "recorded_results/models/CICDOH20_100000_17_standard.npz",
+  "model_sha256": "6db8b6cb34d30eddc12c48680666276cc1498a4c82df9e6a54739fa6b1f0e461",
+  "baseline_path": "recorded_results/CICDOH20_100000_17_standard.jsonl",
+  "baseline_sha256": "6c3202bd3204bd88ca5b3ee2be5e81197b1b3703a977a24cd6c461fc0faa261a",
+  "input_sha256": "cf48e68e83ed1ac8882e832729dd9a640821b7656208c54b2d3f6249c1ab8552",
+  "records_sha256": "15aa50114dde6bcc7a980c939af97ef8fd4ceab4e6796ec4ddc6909d52c0087a"
+}

@@ -1,0 +1,28 @@
+{
+  "cases": 640,
+  "exhaustive_ordered_release_schedules": 92572,
+  "verified_finite_witnesses": 623,
+  "clean_detected_zero_cost_evasions": 45,
+  "discrepancies": 0,
+  "budget_ticks": 5,
+  "seed": 719384,
+  "seconds": 2.7414362919998894,
+  "zero_cost_merge_example": {
+    "buffered_radius": 0,
+    "buffered_times": [
+      0,
+      2,
+      4
+    ],
+    "buffered_segments": [
+      [
+        0,
+        2
+      ]
+    ],
+    "buffered_fixed_radius": 1152921504606846976
+  },
+  "anchored_first_segment_regressions": 2,
+  "positive_finite_full_optima": 141,
+  "positive_finite_fixed_optima": 90
+}

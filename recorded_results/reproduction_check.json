@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "scientific_record_comparisons": 28611,
+  "model_arrays_equal": 30,
+  "floating_tolerance": 1e-12,
+  "ignored_fields": [
+    "batch_seconds",
+    "median_ms",
+    "p95_ms",
+    "seconds"
+  ]
+}

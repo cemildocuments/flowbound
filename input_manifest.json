@@ -1,0 +1,19 @@
+{
+  "upstream_repository": "https://github.com/InspiringGroup-NeoLab/CertTA",
+  "commit": "db2e11be64fba04e4dad24a1eda8256d999f6ee5",
+  "retrieved": "2026-10-04",
+  "files": [
+    {
+      "path": "data/certta/dataset/CICDOH20/json/all.json",
+      "url": "https://raw.githubusercontent.com/InspiringGroup-NeoLab/CertTA/db2e11be64fba04e4dad24a1eda8256d999f6ee5/dataset/CICDOH20/json/all.json",
+      "sha256": "03b4cff563aa1db7aa37a89d948cb3530031a13d8544db3ae488f4050be60457",
+      "bytes": 11281111
+    },
+    {
+      "path": "data/certta/dataset/TIISSRC23/json/all.json",
+      "url": "https://raw.githubusercontent.com/InspiringGroup-NeoLab/CertTA/db2e11be64fba04e4dad24a1eda8256d999f6ee5/dataset/TIISSRC23/json/all.json",
+      "sha256": "ca093f931e4e75e76c3e13a274336d7cc5ba57b329b9188e4827b2da77de6271",
+      "bytes": 9392837
+    }
+  ]
+}

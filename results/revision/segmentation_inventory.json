@@ -1,0 +1,456 @@
+{
+  "CICDOH20": {
+    "records": 6000,
+    "max_gap_us": 255976,
+    "timeouts": {
+      "100000": {
+        "train": {
+          "transcripts": 3918,
+          "original_cuts": 3007,
+          "transcripts_with_cut": 1120
+        },
+        "valid": {
+          "transcripts": 1218,
+          "original_cuts": 678,
+          "transcripts_with_cut": 288
+        },
+        "test": {
+          "transcripts": 864,
+          "original_cuts": 479,
+          "transcripts_with_cut": 213
+        }
+      },
+      "150000": {
+        "train": {
+          "transcripts": 3918,
+          "original_cuts": 1841,
+          "transcripts_with_cut": 775
+        },
+        "valid": {
+          "transcripts": 1218,
+          "original_cuts": 396,
+          "transcripts_with_cut": 184
+        },
+        "test": {
+          "transcripts": 864,
+          "original_cuts": 322,
+          "transcripts_with_cut": 143
+        }
+      },
+      "200000": {
+        "train": {
+          "transcripts": 3918,
+          "original_cuts": 1293,
+          "transcripts_with_cut": 602
+        },
+        "valid": {
+          "transcripts": 1218,
+          "original_cuts": 299,
+          "transcripts_with_cut": 134
+        },
+        "test": {
+          "transcripts": 864,
+          "original_cuts": 241,
+          "transcripts_with_cut": 106
+        }
+      },
+      "250000": {
+        "train": {
+          "transcripts": 3918,
+          "original_cuts": 67,
+          "transcripts_with_cut": 47
+        },
+        "valid": {
+          "transcripts": 1218,
+          "original_cuts": 22,
+          "transcripts_with_cut": 7
+        },
+        "test": {
+          "transcripts": 864,
+          "original_cuts": 6,
+          "transcripts_with_cut": 5
+        }
+      },
+      "300000": {
+        "train": {
+          "transcripts": 3918,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        },
+        "valid": {
+          "transcripts": 1218,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        },
+        "test": {
+          "transcripts": 864,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        }
+      },
+      "500000": {
+        "train": {
+          "transcripts": 3918,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        },
+        "valid": {
+          "transcripts": 1218,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        },
+        "test": {
+          "transcripts": 864,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        }
+      },
+      "750000": {
+        "train": {
+          "transcripts": 3918,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        },
+        "valid": {
+          "transcripts": 1218,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        },
+        "test": {
+          "transcripts": 864,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        }
+      },
+      "1000000": {
+        "train": {
+          "transcripts": 3918,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        },
+        "valid": {
+          "transcripts": 1218,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        },
+        "test": {
+          "transcripts": 864,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        }
+      },
+      "5000000": {
+        "train": {
+          "transcripts": 3918,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        },
+        "valid": {
+          "transcripts": 1218,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        },
+        "test": {
+          "transcripts": 864,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        }
+      },
+      "15000000": {
+        "train": {
+          "transcripts": 3918,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        },
+        "valid": {
+          "transcripts": 1218,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        },
+        "test": {
+          "transcripts": 864,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        }
+      },
+      "30000000": {
+        "train": {
+          "transcripts": 3918,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        },
+        "valid": {
+          "transcripts": 1218,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        },
+        "test": {
+          "transcripts": 864,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        }
+      },
+      "60000000": {
+        "train": {
+          "transcripts": 3918,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        },
+        "valid": {
+          "transcripts": 1218,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        },
+        "test": {
+          "transcripts": 864,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        }
+      },
+      "120000000": {
+        "train": {
+          "transcripts": 3918,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        },
+        "valid": {
+          "transcripts": 1218,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        },
+        "test": {
+          "transcripts": 864,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        }
+      }
+    }
+  },
+  "TIISSRC23": {
+    "records": 4800,
+    "max_gap_us": 255990,
+    "timeouts": {
+      "100000": {
+        "train": {
+          "transcripts": 3235,
+          "original_cuts": 1751,
+          "transcripts_with_cut": 981
+        },
+        "valid": {
+          "transcripts": 746,
+          "original_cuts": 413,
+          "transcripts_with_cut": 236
+        },
+        "test": {
+          "transcripts": 819,
+          "original_cuts": 336,
+          "transcripts_with_cut": 193
+        }
+      },
+      "150000": {
+        "train": {
+          "transcripts": 3235,
+          "original_cuts": 1474,
+          "transcripts_with_cut": 829
+        },
+        "valid": {
+          "transcripts": 746,
+          "original_cuts": 296,
+          "transcripts_with_cut": 183
+        },
+        "test": {
+          "transcripts": 819,
+          "original_cuts": 301,
+          "transcripts_with_cut": 172
+        }
+      },
+      "200000": {
+        "train": {
+          "transcripts": 3235,
+          "original_cuts": 1019,
+          "transcripts_with_cut": 610
+        },
+        "valid": {
+          "transcripts": 746,
+          "original_cuts": 149,
+          "transcripts_with_cut": 102
+        },
+        "test": {
+          "transcripts": 819,
+          "original_cuts": 235,
+          "transcripts_with_cut": 142
+        }
+      },
+      "250000": {
+        "train": {
+          "transcripts": 3235,
+          "original_cuts": 52,
+          "transcripts_with_cut": 49
+        },
+        "valid": {
+          "transcripts": 746,
+          "original_cuts": 5,
+          "transcripts_with_cut": 5
+        },
+        "test": {
+          "transcripts": 819,
+          "original_cuts": 6,
+          "transcripts_with_cut": 5
+        }
+      },
+      "300000": {
+        "train": {
+          "transcripts": 3235,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        },
+        "valid": {
+          "transcripts": 746,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        },
+        "test": {
+          "transcripts": 819,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        }
+      },
+      "500000": {
+        "train": {
+          "transcripts": 3235,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        },
+        "valid": {
+          "transcripts": 746,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        },
+        "test": {
+          "transcripts": 819,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        }
+      },
+      "750000": {
+        "train": {
+          "transcripts": 3235,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        },
+        "valid": {
+          "transcripts": 746,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        },
+        "test": {
+          "transcripts": 819,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        }
+      },
+      "1000000": {
+        "train": {
+          "transcripts": 3235,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        },
+        "valid": {
+          "transcripts": 746,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        },
+        "test": {
+          "transcripts": 819,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        }
+      },
+      "5000000": {
+        "train": {
+          "transcripts": 3235,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        },
+        "valid": {
+          "transcripts": 746,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        },
+        "test": {
+          "transcripts": 819,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        }
+      },
+      "15000000": {
+        "train": {
+          "transcripts": 3235,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        },
+        "valid": {
+          "transcripts": 746,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        },
+        "test": {
+          "transcripts": 819,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        }
+      },
+      "30000000": {
+        "train": {
+          "transcripts": 3235,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        },
+        "valid": {
+          "transcripts": 746,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        },
+        "test": {
+          "transcripts": 819,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        }
+      },
+      "60000000": {
+        "train": {
+          "transcripts": 3235,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        },
+        "valid": {
+          "transcripts": 746,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        },
+        "test": {
+          "transcripts": 819,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        }
+      },
+      "120000000": {
+        "train": {
+          "transcripts": 3235,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        },
+        "valid": {
+          "transcripts": 746,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        },
+        "test": {
+          "transcripts": 819,
+          "original_cuts": 0,
+          "transcripts_with_cut": 0
+        }
+      }
+    }
+  }
+}

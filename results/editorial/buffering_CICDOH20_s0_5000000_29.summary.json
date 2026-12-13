@@ -1,0 +1,82 @@
+{
+  "key": "buffering_CICDOH20_s0_5000000_29",
+  "dataset": "CICDOH20",
+  "split": 0,
+  "seed": 29,
+  "tau": 5000000,
+  "records": 864,
+  "malicious": 506,
+  "benign": 358,
+  "clean_detected": 506,
+  "false_positives": 4,
+  "groups": 15,
+  "wall_seconds": 1.1001824589993703,
+  "median_ms": 2.7207084999645303,
+  "p95_ms": 11.7319955496896,
+  "zero_cost_evasions_of_clean_detected": 0,
+  "strict_buffering_improvements": 0,
+  "strict_fixed_buffering_improvements": 0,
+  "finite_witnesses": 708,
+  "detected_finite_witnesses_with_compressed_gaps": 0,
+  "detected_finite_witnesses_removing_original_cuts": 0,
+  "witnesses_at_100ms": {
+    "initially_detected_evading": 0,
+    "max_packet_holding_time_us": null,
+    "sum_packet_holding_time_us": null,
+    "max_holding_above_100ms": 0,
+    "zero_completion_cost": 0,
+    "zero_cost_max_packet_holding_time_us": null,
+    "removing_original_cuts": 0,
+    "compressed_gap_count": 0
+  },
+  "curves": {
+    "0": {
+      "gap_radius": 506,
+      "gap_fixed_radius": 506,
+      "buffered_radius": 506,
+      "buffered_fixed_radius": 506
+    },
+    "10000": {
+      "gap_radius": 506,
+      "gap_fixed_radius": 506,
+      "buffered_radius": 506,
+      "buffered_fixed_radius": 506
+    },
+    "50000": {
+      "gap_radius": 506,
+      "gap_fixed_radius": 506,
+      "buffered_radius": 506,
+      "buffered_fixed_radius": 506
+    },
+    "100000": {
+      "gap_radius": 506,
+      "gap_fixed_radius": 506,
+      "buffered_radius": 506,
+      "buffered_fixed_radius": 506
+    },
+    "200000": {
+      "gap_radius": 506,
+      "gap_fixed_radius": 506,
+      "buffered_radius": 506,
+      "buffered_fixed_radius": 506
+    },
+    "500000": {
+      "gap_radius": 506,
+      "gap_fixed_radius": 506,
+      "buffered_radius": 506,
+      "buffered_fixed_radius": 506
+    },
+    "1000000": {
+      "gap_radius": 506,
+      "gap_fixed_radius": 506,
+      "buffered_radius": 506,
+      "buffered_fixed_radius": 506
+    }
+  },
+  "model_path": "recorded_results/models/CICDOH20_5000000_29_standard.npz",
+  "model_sha256": "0909a1a5f6371da9ea1b143206defa50e2abd7c46feaffc907cf9f97c9ee0bf4",
+  "baseline_path": "recorded_results/CICDOH20_5000000_29_standard.jsonl",
+  "baseline_sha256": "6005de0a9aab063a5239c2225fb3e3a1677ca0b07522faa78c16c2fce4c1a03b",
+  "input_sha256": "cf48e68e83ed1ac8882e832729dd9a640821b7656208c54b2d3f6249c1ab8552",
+  "records_sha256": "d3cdcf833c0c89f32297c3f5fee20a050715e680f520fa6a6915ea38e63d8dd0"
+}

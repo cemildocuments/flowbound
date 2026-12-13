@@ -1,0 +1,16 @@
+{
+  "compared_records": 26928,
+  "non_timing_discrepancies": 0,
+  "positive_draws_total": 10355993,
+  "draws_per_input_beta": 1000,
+  "unique_transcripts": 1683,
+  "retained_source_checks": "all four files match pinned upstream Git blobs",
+  "checks": [
+    "all seeded positive counts reproduce exactly",
+    "all confidence bounds reproduce exactly",
+    "all returned radii reproduce exactly",
+    "all base predictions reproduce exactly",
+    "all upstream radius identities checked during runs"
+  ],
+  "timing_fields_excluded": true
+}

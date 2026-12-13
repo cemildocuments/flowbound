@@ -1,0 +1,108 @@
+{
+  "benchmark": "CertTA released kernels with explicit base-classifier adapters",
+  "upstream": {
+    "repository": "https://github.com/InspiringGroup-NeoLab/CertTA",
+    "commit": "db2e11be64fba04e4dad24a1eda8256d999f6ee5",
+    "files": {
+      "certification/smoothing.py": "5112e228c76b55477e06d4279002322ce74defafecd9b0c763f55baf76332ad3",
+      "certification/radius.py": "15b5b10165042bcc70c3268dd54ced52c270a567b76ec0f4ffe1ae73e0cab70d",
+      "evaluation/utilities.py": "eaf9079dbe1ab4b955bb317690809552ac1cb1f178809bc75da51c72347d71eb",
+      "LICENSE": "e326fd3c9756432eaf8670d5e89b7464492af00e925edea299242ce72f7f41e5"
+    }
+  },
+  "arguments": {
+    "datasets": [
+      "TIISSRC23",
+      "CICDOH20"
+    ],
+    "betas_ms": [
+      10,
+      40,
+      100,
+      250
+    ],
+    "draws": 1000,
+    "workers": 4,
+    "limit": 0,
+    "output_prefix": "revision_external_repeat"
+  },
+  "platform": "macOS-14.8.1-arm64-arm-64bit",
+  "models": {
+    "TIISSRC23_100000": {
+      "path": "recorded_results/models/TIISSRC23_100000_17_standard.npz",
+      "sha256": "27577b62e56b240460511094be334a409cc75998e5399dd9d0a8de402da1c7fb"
+    },
+    "TIISSRC23_5000000": {
+      "path": "recorded_results/models/TIISSRC23_5000000_17_standard.npz",
+      "sha256": "e3c6d75e08748ac8169466bb9e5a86e2420e2aef797fb57718a1491bf58e0a5b"
+    },
+    "CICDOH20_100000": {
+      "path": "recorded_results/models/CICDOH20_100000_17_standard.npz",
+      "sha256": "6db8b6cb34d30eddc12c48680666276cc1498a4c82df9e6a54739fa6b1f0e461"
+    },
+    "CICDOH20_5000000": {
+      "path": "recorded_results/models/CICDOH20_5000000_17_standard.npz",
+      "sha256": "8387738fe50d77f39d0eb0628bdcf4633d002b0e7d22cec573ac27c2edb10eff"
+    }
+  },
+  "blocks": [
+    {
+      "dataset": "TIISSRC23",
+      "beta_ms": 10,
+      "unique_transcripts": 819,
+      "wall_seconds": 8.520404999959283
+    },
+    {
+      "dataset": "TIISSRC23",
+      "beta_ms": 40,
+      "unique_transcripts": 819,
+      "wall_seconds": 8.614965790999122
+    },
+    {
+      "dataset": "TIISSRC23",
+      "beta_ms": 100,
+      "unique_transcripts": 819,
+      "wall_seconds": 8.805417875002604
+    },
+    {
+      "dataset": "TIISSRC23",
+      "beta_ms": 250,
+      "unique_transcripts": 819,
+      "wall_seconds": 9.11033233301714
+    },
+    {
+      "dataset": "CICDOH20",
+      "beta_ms": 10,
+      "unique_transcripts": 864,
+      "wall_seconds": 8.401107457990292
+    },
+    {
+      "dataset": "CICDOH20",
+      "beta_ms": 40,
+      "unique_transcripts": 864,
+      "wall_seconds": 8.235435041016899
+    },
+    {
+      "dataset": "CICDOH20",
+      "beta_ms": 100,
+      "unique_transcripts": 864,
+      "wall_seconds": 8.536173125030473
+    },
+    {
+      "dataset": "CICDOH20",
+      "beta_ms": 250,
+      "unique_transcripts": 864,
+      "wall_seconds": 8.823823707993142
+    }
+  ],
+  "wall_seconds": 71.04489479196491,
+  "guarantee": "Individual confidence 1-alpha for fixed positive class; not simultaneous confidence across records.",
+  "radius_units": "Unmodified upstream non-PCAP radius in ms multiplied by 1000. No upward rescaling.",
+  "sampling_semantics": "Upstream packet sampling order, direction normalization, and sqrt(2/pi) rescaling retained.",
+  "adapters": {
+    "idle_monitor": "Re-export each sampled sequence with idle timeout, then OR alarms.",
+    "one_record": "Classify each sampled sequence once without idle splitting."
+  },
+  "inference_timing": "Inference time includes both adapters; sampling is shared across tau and adapter.",
+  "coverage_interval": "Grouped bootstrap conditional on fixed model and sampled certificate outputs."
+}

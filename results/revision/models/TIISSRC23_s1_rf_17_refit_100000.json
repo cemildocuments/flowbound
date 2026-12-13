@@ -1,0 +1,21 @@
+{
+  "family": "rf",
+  "augmented": false,
+  "seed": 17,
+  "train_timeout_us": 100000,
+  "training_records": 4551,
+  "validation_fpr": 0.00906344410876133,
+  "validation_benign": 331,
+  "alarm": 1422379,
+  "score_unit": 4.768444342717632e-07,
+  "score_offset": 0.0,
+  "fidelity": {
+    "records": 1750,
+    "label_disagreements": 0,
+    "max_score_error": 2.368633442856316e-06,
+    "kendall_tau_b": 1.0
+  },
+  "dataset": "TIISSRC23",
+  "split": 1,
+  "policy": "refit"
+}

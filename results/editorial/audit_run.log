@@ -1,0 +1,30 @@
+maxgap {'configurations': 20, 'records': 17670, 'thresholds': 20, 'witnesses': 3865, 'recomputed_optima': 40}
+buffering {'configurations': 20, 'records': 17670, 'thresholds': 20, 'witnesses': 26097, 'recomputed_optima': 40}
+ablation {'configurations': 36, 'records': 30294, 'thresholds': 36, 'witnesses': 6688, 'static_identities': 10098}
+{
+  "status": "PASS",
+  "counts": {
+    "maxgap": {
+      "configurations": 20,
+      "records": 17670,
+      "thresholds": 20,
+      "witnesses": 3865,
+      "recomputed_optima": 40
+    },
+    "buffering": {
+      "configurations": 20,
+      "records": 17670,
+      "thresholds": 20,
+      "witnesses": 26097,
+      "recomputed_optima": 40
+    },
+    "ablation": {
+      "configurations": 36,
+      "records": 30294,
+      "thresholds": 36,
+      "witnesses": 6688,
+      "static_identities": 10098
+    }
+  },
+  "seconds": 10.041650500000287
+}

@@ -1,0 +1,47 @@
+{
+  "version": "3.0.0",
+  "purpose": "Current source documentation normalization. Recorded experiment hashes and run-source snapshots are retained; this metadata does not represent an experiment rerun.",
+  "equivalence_check": "Python abstract syntax trees are identical after removing module/function/class docstrings; comments do not appear in the AST. CLI help derived from module documentation may change.",
+  "files": {
+    "run_all.py": {
+      "current_source_sha256": "9bfcd29814b85973ecc98fe7e0583018acef8dece742caf2356bed9ebf0953db",
+      "computational_ast_equal": true,
+      "before_documentation_sha256": "96a67151727a570b47e50910b692a48aaa9eb4a1f93e9fbce7923902a44bf918"
+    },
+    "audit_revision.py": {
+      "current_source_sha256": "6da4aca14a0ca3c0aee07542bb73002b04c3637924c725f81684240dc00e5935",
+      "computational_ast_equal": true,
+      "before_documentation_sha256": "1b4cf62d9073ffa9b9dac735f036a789f4e65178225578be4eae9f57e5b7a28e"
+    },
+    "run_revision.py": {
+      "current_source_sha256": "3d037cc3f4c3dc7259287bed57e62ad83b8047194e1b9315519f138103b882e8",
+      "computational_ast_equal": true,
+      "before_documentation_sha256": "db7f0be46702e9c0a92fd1aecb3bcceb91e0aa0446a49b386dc8538917b517ab"
+    },
+    "run_feature_ablation.py": {
+      "current_source_sha256": "a28cb8abfeb6d5ef61f1c487169f28b00ae86a215e20cdc127f3327a662b7d98",
+      "computational_ast_equal": true,
+      "before_documentation_sha256": "ed15fb4cdc79168733a22ffa125c8af10dc11bb230414d8cdff1c1ee5ff04db7"
+    },
+    "audit_editorial.py": {
+      "current_source_sha256": "9c947a58f84e15e6d8f3f0d0b600ead3e337bcceebff1ef59b1aa6c1465f2ee9",
+      "computational_ast_equal": true,
+      "before_documentation_sha256": "dd18ab42b5eb2cfd3d3ccd46ee797a2f30d58b79119eab20385b95d6ec23c3ff"
+    },
+    "run_external.py": {
+      "current_source_sha256": "5a4a8c67295c664113f3aa84081cd50aa8af222dbfae19ff0ba538fb894f880e",
+      "computational_ast_equal": true,
+      "before_documentation_sha256": "6bde0dd17eb81a078273b30adbab98809384ef1246d42139b0c3dc7b71613894"
+    },
+    "make_revision_figures.py": {
+      "current_source_sha256": "3feaf8da0651a82f22e36408ad86b1bd7dc291c1a585713a9accda861369b3fc",
+      "computational_ast_equal": true,
+      "before_documentation_sha256": "9ec5d9d6f29a9e827d098899eece1653128c6fa4e202cba2902de4ca2862e6cb"
+    },
+    "make_mechanism_figure.py": {
+      "current_source_sha256": "6f693906a5915f4945e4406b02726f7295cdc53e8c79a15243ded1e4486d6534",
+      "computational_ast_equal": true,
+      "before_documentation_sha256": "d0faed6d79ef568c492979c3bd95a49c262d897c75c675608b0eea730f5c8173"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "timeouts_us": [
+    100000,
+    150000,
+    200000,
+    250000,
+    300000,
+    500000,
+    750000,
+    1000000,
+    5000000,
+    15000000,
+    30000000,
+    60000000,
+    120000000
+  ],
+  "absolute_budgets_us": [
+    10000,
+    50000,
+    100000,
+    200000,
+    500000,
+    1000000
+  ],
+  "group_assignments": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "workers": 4,
+  "platform": "macOS-14.8.1-arm64-arm-64bit",
+  "families": {
+    "rf": "32 trees, depth 6, minimum leaf 5, balanced classes",
+    "gbdt": "64 trees, depth 3, minimum leaf 5, learning rate 0.1, balanced sample weights"
+  },
+  "frozen_classifier_timeout_us": 100000,
+  "augmentation": "three uniformly sampled contiguous subsegments per training transcript, seed equal to classifier seed; original and augmented pools each total weight one per transcript"
+}

@@ -1,0 +1,41 @@
+{
+  "training_records": 3918,
+  "training_seconds": 0.0398962079998455,
+  "validation_benign": 685,
+  "validation_fpr": 0.00583941605839416,
+  "alarm": 122804,
+  "columns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "feature_names": [
+    "packets",
+    "bytes",
+    "minimum_length",
+    "maximum_length",
+    "mean_length_floor",
+    "forward_packets",
+    "forward_bytes",
+    "second_length_moment_floor",
+    "duration_us",
+    "mean_gap_us_floor",
+    "packet_rate_floor",
+    "byte_rate_floor"
+  ],
+  "fidelity": {
+    "test_exported_records": 864,
+    "label_disagreements": 0,
+    "max_probability_error": 6.689694286299286e-07,
+    "kendall_tau_b": 1.0
+  }
+}
